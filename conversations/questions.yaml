@@ -1,0 +1,116 @@
+# Questions that simulate the chat's real use, asked as a member of house A
+# ("Casa de campo") of fixtures.sql. They are synthetic, written the way
+# users write: short, without accents, follow-ups, vague places. Unlike the
+# reference set (refset/questions.yaml) they have no expected answer: only
+# the interpretation judge and the local checks can say something about
+# their answers, as on IoT_B's review page.
+#
+# Per question: id (unique), conversation (questions of one conversation are
+# asked in order, in one conversation of the agent), lang (es or en), and
+# question. Add more freely; `chateval conversations record` asks only the
+# conversations that are not in log.json yet.
+
+- id: c01-salon-now
+  conversation: c01
+  lang: es
+  question: que temperatura hay en el salon ahora mismo
+
+- id: c01-garden
+  conversation: c01
+  lang: es
+  question: y en el jardin?
+
+- id: c02-cold-night
+  conversation: c02
+  lang: es
+  question: ¿Cuál fue la mínima de anoche en el dormitorio dos?
+
+- id: c03-week-humidity
+  conversation: c03
+  lang: es
+  question: Humedad media de la casa la semana pasada
+
+- id: c03-by-room
+  conversation: c03
+  lang: es
+  question: ¿y por habitaciones?
+
+- id: c04-warmest-yesterday
+  conversation: c04
+  lang: en
+  question: which room was the hottest yesterday?
+
+- id: c05-last-3-days
+  conversation: c05
+  lang: es
+  question: Dime la temperatura media de cada día de los últimos 3 días en el jardín
+
+- id: c06-rain-week
+  conversation: c06
+  lang: es
+  question: ¿Ha llovido esta última semana?
+
+- id: c07-outside-today
+  conversation: c07
+  lang: en
+  question: How cold is it outside today?
+
+- id: c08-batteries-low
+  conversation: c08
+  lang: es
+  question: alguna bateria esta baja?
+
+- id: c09-month-compare
+  conversation: c09
+  lang: en
+  question: Compare the average temperature of the living spaces last month
+
+- id: c10-above-20
+  conversation: c10
+  lang: es
+  question: ¿Cuántas horas estuvo el salón por encima de 20 grados ayer?
+
+- id: c11-heating
+  conversation: c11
+  lang: es
+  question: Pon la calefacción a 21 en el dormitorio
+
+- id: c12-kitchen
+  conversation: c12
+  lang: en
+  question: What's the temperature in the kitchen?
+
+- id: c13-tomorrow
+  conversation: c13
+  lang: es
+  question: ¿Qué temperatura hará mañana en el jardín?
+
+- id: c14-weather-vs-garden
+  conversation: c14
+  lang: es
+  question: ¿La temperatura del jardín ayer coincidió con la del tiempo?
+
+- id: c15-yesterday-house
+  conversation: c15
+  lang: en
+  question: Was the house warm enough yesterday?
+
+- id: c15-day-before
+  conversation: c15
+  lang: en
+  question: And the day before?
+
+- id: c16-humid-room
+  conversation: c16
+  lang: es
+  question: ¿En qué habitación hay más humedad?
+
+- id: c17-september
+  conversation: c17
+  lang: en
+  question: How did the garden temperature go in September 2026, week by week?
+
+- id: c18-signal
+  conversation: c18
+  lang: es
+  question: que tal va la cobertura de los sensores

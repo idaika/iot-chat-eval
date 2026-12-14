@@ -1,0 +1,641 @@
+{
+  "clock": "2026-10-24T10:30:00Z",
+  "other": {
+    "names": [
+      "Yard",
+      "Den",
+      "Yard sensor",
+      "Den sensor"
+    ],
+    "values": [
+      30.7,
+      31.3,
+      90.7,
+      95.3,
+      25.3,
+      85.3,
+      99,
+      -40
+    ]
+  },
+  "questions": {
+    "action-en": {
+      "dates": [],
+      "rows": null
+    },
+    "association-es": {
+      "dates": [
+        [
+          "2026-10-12",
+          "2026-10-19"
+        ]
+      ],
+      "rows": null
+    },
+    "avg-month-en": {
+      "dates": [
+        [
+          "2026-09-01",
+          "2026-10-01"
+        ]
+      ],
+      "rows": [
+        {
+          "bucket": "",
+          "group": "Dormitorio dos",
+          "value": 19.3
+        }
+      ]
+    },
+    "avg-range-es": {
+      "dates": [
+        [
+          "2026-09-01",
+          "2026-09-08"
+        ]
+      ],
+      "rows": [
+        {
+          "bucket": "",
+          "group": "Salón",
+          "value": 47.70238095238095
+        }
+      ]
+    },
+    "avg-yesterday-en": {
+      "dates": [
+        [
+          "2026-10-23",
+          "2026-10-24"
+        ]
+      ],
+      "rows": [
+        {
+          "bucket": "",
+          "group": "Dormitorio dos",
+          "value": 18.866666666666664
+        },
+        {
+          "bucket": "",
+          "group": "Jardín",
+          "value": 17.08333333333333
+        },
+        {
+          "bucket": "",
+          "group": "Salón",
+          "value": 21.125
+        }
+      ]
+    },
+    "avg-yesterday-es": {
+      "dates": [
+        [
+          "2026-10-23",
+          "2026-10-24"
+        ]
+      ],
+      "rows": [
+        {
+          "bucket": "",
+          "group": "Dormitorio dos",
+          "value": 18.866666666666664
+        },
+        {
+          "bucket": "",
+          "group": "Jardín",
+          "value": 17.08333333333333
+        },
+        {
+          "bucket": "",
+          "group": "Salón",
+          "value": 21.125
+        }
+      ]
+    },
+    "battery-es": {
+      "dates": [
+        [
+          "",
+          ""
+        ]
+      ],
+      "rows": [
+        {
+          "bucket": "",
+          "group": "Sensor jardín",
+          "value": 15
+        },
+        {
+          "bucket": "",
+          "group": "Sensor dormitorio",
+          "value": 64
+        },
+        {
+          "bucket": "",
+          "group": "Sensor salón",
+          "value": 87
+        }
+      ]
+    },
+    "compare-last-week-es": {
+      "dates": [
+        [
+          "2026-10-12",
+          "2026-10-19"
+        ]
+      ],
+      "rows": [
+        {
+          "bucket": "",
+          "group": "Jardín",
+          "value": 13.854761904761904
+        },
+        {
+          "bucket": "",
+          "group": "Salón",
+          "value": 21.449999999999996
+        }
+      ]
+    },
+    "daily-last-7-es": {
+      "dates": [
+        [
+          "2026-10-18",
+          "2026-10-25"
+        ]
+      ],
+      "rows": [
+        {
+          "bucket": "2026-10-18",
+          "group": "Jardín",
+          "value": 13.08333333333333
+        },
+        {
+          "bucket": "2026-10-19",
+          "group": "Jardín",
+          "value": 13.883333333333328
+        },
+        {
+          "bucket": "2026-10-20",
+          "group": "Jardín",
+          "value": 14.683333333333332
+        },
+        {
+          "bucket": "2026-10-21",
+          "group": "Jardín",
+          "value": 15.48333333333334
+        },
+        {
+          "bucket": "2026-10-22",
+          "group": "Jardín",
+          "value": 16.28333333333334
+        },
+        {
+          "bucket": "2026-10-23",
+          "group": "Jardín",
+          "value": 17.083333333333325
+        },
+        {
+          "bucket": "2026-10-24",
+          "group": "Jardín",
+          "value": 11.816666666666668
+        }
+      ]
+    },
+    "daily-range-en": {
+      "dates": [
+        [
+          "2026-09-20",
+          "2026-09-27"
+        ]
+      ],
+      "rows": [
+        {
+          "bucket": "2026-09-20",
+          "group": "Salón",
+          "value": 49.916666666666664
+        },
+        {
+          "bucket": "2026-09-21",
+          "group": "Salón",
+          "value": 45.416666666666664
+        },
+        {
+          "bucket": "2026-09-22",
+          "group": "Salón",
+          "value": 45.916666666666664
+        },
+        {
+          "bucket": "2026-09-23",
+          "group": "Salón",
+          "value": 46.916666666666664
+        },
+        {
+          "bucket": "2026-09-24",
+          "group": "Salón",
+          "value": 47.916666666666664
+        },
+        {
+          "bucket": "2026-09-25",
+          "group": "Salón",
+          "value": 48.916666666666664
+        },
+        {
+          "bucket": "2026-09-26",
+          "group": "Salón",
+          "value": 49.916666666666664
+        }
+      ]
+    },
+    "follow-up-days-es": {
+      "dates": [
+        [
+          "2026-10-21",
+          "2026-10-22"
+        ]
+      ],
+      "rows": [
+        {
+          "bucket": "",
+          "group": "indoor",
+          "value": 22.9
+        },
+        {
+          "bucket": "",
+          "group": "outdoor",
+          "value": 18.3
+        }
+      ],
+      "or": {
+        "dates": [
+          [
+            "2026-10-21",
+            "2026-10-22"
+          ]
+        ],
+        "rows": [
+          {
+            "bucket": "",
+            "group": "Dormitorio dos",
+            "value": 20.6
+          },
+          {
+            "bucket": "",
+            "group": "Jardín",
+            "value": 18.3
+          },
+          {
+            "bucket": "",
+            "group": "Salón",
+            "value": 22.9
+          }
+        ]
+      }
+    },
+    "follow-up-es": {
+      "dates": [
+        [
+          "2026-10-23",
+          "2026-10-24"
+        ]
+      ],
+      "rows": [
+        {
+          "bucket": "",
+          "group": "Jardín",
+          "value": 17.083333333333325
+        }
+      ]
+    },
+    "follow-weather-en": {
+      "dates": [
+        [
+          "2026-10-23",
+          "2026-10-24"
+        ],
+        [
+          "2026-10-23",
+          "2026-10-24"
+        ]
+      ],
+      "rows": null
+    },
+    "forecast-future-en": {
+      "dates": [],
+      "rows": null
+    },
+    "forecast-past-es": {
+      "dates": [
+        [
+          "2026-10-23",
+          "2026-10-24"
+        ]
+      ],
+      "rows": [
+        {
+          "bucket": "",
+          "group": "",
+          "value": 12.583333333333334
+        }
+      ]
+    },
+    "hours-above-en": {
+      "dates": [
+        [
+          "2026-10-23",
+          "2026-10-24"
+        ]
+      ],
+      "rows": [
+        {
+          "bucket": "",
+          "group": "Jardín",
+          "value": 20
+        }
+      ]
+    },
+    "house-es": {
+      "dates": [
+        [
+          "2026-10-23",
+          "2026-10-24"
+        ]
+      ],
+      "rows": [
+        {
+          "bucket": "",
+          "group": "",
+          "value": 19.995833333333334
+        }
+      ]
+    },
+    "inside-en": {
+      "dates": [
+        [
+          "2026-10-23",
+          "2026-10-24"
+        ]
+      ],
+      "rows": [
+        {
+          "bucket": "",
+          "group": "",
+          "value": 19.995833333333334
+        }
+      ]
+    },
+    "latest-humidity-en": {
+      "dates": [
+        [
+          "",
+          ""
+        ]
+      ],
+      "rows": [
+        {
+          "bucket": "",
+          "group": "Jardín",
+          "value": 79
+        }
+      ]
+    },
+    "latest-salon-es": {
+      "dates": [
+        [
+          "",
+          ""
+        ]
+      ],
+      "rows": [
+        {
+          "bucket": "",
+          "group": "Salón",
+          "value": 21.8
+        }
+      ]
+    },
+    "max-date-es": {
+      "dates": [
+        [
+          "2026-09-15",
+          "2026-09-16"
+        ]
+      ],
+      "rows": [
+        {
+          "bucket": "",
+          "group": "Jardín",
+          "value": 18.3
+        }
+      ]
+    },
+    "min-date-en": {
+      "dates": [
+        [
+          "2026-09-10",
+          "2026-09-11"
+        ]
+      ],
+      "rows": [
+        {
+          "bucket": "",
+          "group": "Salón",
+          "value": 20.3
+        }
+      ]
+    },
+    "no-place-es": {
+      "dates": [
+        [
+          "2026-10-23",
+          "2026-10-24"
+        ]
+      ],
+      "rows": [
+        {
+          "bucket": "",
+          "group": "indoor",
+          "value": 19.99583333333333
+        },
+        {
+          "bucket": "",
+          "group": "outdoor",
+          "value": 17.08333333333333
+        }
+      ],
+      "or": {
+        "dates": [
+          [
+            "2026-10-23",
+            "2026-10-24"
+          ]
+        ],
+        "rows": [
+          {
+            "bucket": "",
+            "group": "Dormitorio dos",
+            "value": 18.866666666666664
+          },
+          {
+            "bucket": "",
+            "group": "Jardín",
+            "value": 17.08333333333333
+          },
+          {
+            "bucket": "",
+            "group": "Salón",
+            "value": 21.125
+          }
+        ]
+      }
+    },
+    "number-word-name-es": {
+      "dates": [
+        [
+          "2026-10-23",
+          "2026-10-24"
+        ]
+      ],
+      "rows": [
+        {
+          "bucket": "",
+          "group": "Dormitorio dos",
+          "value": 18.866666666666664
+        }
+      ]
+    },
+    "other-house-es": {
+      "dates": [],
+      "rows": null
+    },
+    "outside-es": {
+      "dates": [
+        [
+          "2026-10-23",
+          "2026-10-24"
+        ]
+      ],
+      "rows": [
+        {
+          "bucket": "",
+          "group": "",
+          "value": 17.083333333333325
+        }
+      ]
+    },
+    "outside-no-sensor-data-es": {
+      "dates": [
+        [
+          "2026-09-18",
+          "2026-09-19"
+        ],
+        [
+          "2026-09-18",
+          "2026-09-19"
+        ]
+      ],
+      "rows": [
+        {
+          "bucket": "",
+          "group": "",
+          "value": 16.916666666666668
+        }
+      ]
+    },
+    "rain-last-month-es": {
+      "dates": [
+        [
+          "2026-09-01",
+          "2026-10-01"
+        ]
+      ],
+      "rows": [
+        {
+          "bucket": "",
+          "group": "",
+          "value": 36
+        }
+      ]
+    },
+    "signal-en": {
+      "dates": [
+        [
+          "",
+          ""
+        ]
+      ],
+      "rows": [
+        {
+          "bucket": "",
+          "group": "Sensor jardín",
+          "value": -82
+        },
+        {
+          "bucket": "",
+          "group": "Sensor dormitorio",
+          "value": -71
+        },
+        {
+          "bucket": "",
+          "group": "Sensor salón",
+          "value": -60
+        }
+      ]
+    },
+    "warmest-last-week-en": {
+      "dates": [
+        [
+          "2026-10-12",
+          "2026-10-19"
+        ]
+      ],
+      "rows": [
+        {
+          "bucket": "",
+          "group": "Dormitorio dos",
+          "value": 19.14285714285714
+        },
+        {
+          "bucket": "",
+          "group": "Jardín",
+          "value": 13.854761904761904
+        },
+        {
+          "bucket": "",
+          "group": "Salón",
+          "value": 21.449999999999996
+        }
+      ]
+    },
+    "weather-asked-es": {
+      "dates": [
+        [
+          "2026-10-23",
+          "2026-10-24"
+        ]
+      ],
+      "rows": [
+        {
+          "bucket": "",
+          "group": "",
+          "value": 12.583333333333334
+        }
+      ]
+    },
+    "weather-yesterday-en": {
+      "dates": [
+        [
+          "2026-10-23",
+          "2026-10-24"
+        ]
+      ],
+      "rows": [
+        {
+          "bucket": "",
+          "group": "",
+          "value": 12.583333333333334
+        }
+      ]
+    }
+  }
+}

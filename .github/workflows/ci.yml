@@ -1,0 +1,65 @@
+name: ci
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  replay:
+    name: scorer tests and replay of the recorded runs
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-go@v6
+        with:
+          go-version-file: go.mod
+      - name: gofmt
+        run: test -z "$(gofmt -l .)" || { gofmt -l .; exit 1; }
+      - run: go vet ./...
+      - name: tests (exact replay, tampered answers, scorer unit tests, the judge with a fake model)
+        run: go test -count=1 -v ./...
+      - name: replay every recorded run (exit 3 when the gate fails or a score differs)
+        run: |
+          for dir in runs/*/; do
+            go run ./cmd/chateval replay -run "$(basename "$dir")"
+            echo
+          done
+      - name: interpretation judge, replayed (recorded verdicts and calibrations, no model)
+        run: |
+          for dir in runs/*/; do
+            if [ -f "$dir/judge.json" ]; then
+              go run ./cmd/chateval judge -run "$(basename "$dir")" > /dev/null
+              go run ./cmd/chateval calibrate -run "$(basename "$dir")" -check
+              echo
+            fi
+          done
+          if [ -f conversations/log.json ]; then
+            go run ./cmd/chateval conversations list -flagged
+          fi
+
+  ground-truth:
+    name: ground truth and reference agent on the raw tables
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:18.6-alpine
+        env:
+          POSTGRES_PASSWORD: eval
+          POSTGRES_DB: chateval
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd "pg_isready -U postgres" --health-interval 2s --health-timeout 5s --health-retries 20
+    env:
+      DATABASE_URL: postgres://postgres:eval@localhost:5432/chateval
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-go@v6
+        with:
+          go-version-file: go.mod
+      - name: frozen expected.json equals the SQL ground truth at each run's clock
+        run: go run ./cmd/chateval freeze -run all -check
+      - name: reference agent's tool against the ground truth (scripted model, no network)
+        run: go test -count=1 -v ./agent/

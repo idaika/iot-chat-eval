@@ -1,0 +1,9 @@
+{
+  "name": "run-1-sensors-first",
+  "label": "Sensors first; the weather only when asked for, with its source",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "clock": "2026-10-24T10:30:00Z",
+  "provider_requests": 401,
+  "request_findings": 0
+}

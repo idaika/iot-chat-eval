@@ -1,0 +1,2589 @@
+{
+  "fingerprint": {
+    "id": "13240676a7195fee",
+    "provider": "openai",
+    "host": "api.openai.com",
+    "model": "gpt-4.1",
+    "temperature": 0,
+    "prompt_sha256": "94f2ced6a8d9f3ddb26e2a546864d103ec2501c5a4acbf4914ffce62e882038d",
+    "input_format": "1"
+  },
+  "requests": 111,
+  "blocked": 0,
+  "items": [
+    {
+      "id": "avg-yesterday-es",
+      "run": 1,
+      "variant": "recorded",
+      "input_sha256": "def6330a9daf4d176993c45c79b0be9eccefdd0dc07318265d9b415dfa5b1cc1",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "All locations are queried, grouped by location, for the correct period (yesterday). This matches the question."
+      }
+    },
+    {
+      "id": "avg-yesterday-es",
+      "run": 1,
+      "variant": "alt-period",
+      "input_sha256": "5384584c0404e58c07202e7ca4eb5ebd42787adb375d8d905260e5b7a001cf03",
+      "verdict": {
+        "judged": true,
+        "matches": false,
+        "reason": "The queries use the period 2026-10-24 to 2026-10-25, which is the day before yesterday, not yesterday. The correct period for 'ayer' (yesterday) is 2026-10-25 to 2026-10-26."
+      }
+    },
+    {
+      "id": "avg-yesterday-es",
+      "run": 1,
+      "variant": "alt-metric",
+      "input_sha256": "abc4517c05b0e65b2efccc5ad3936a52c2e525c9c943cc3eeb6ba9fd885befe7",
+      "verdict": {
+        "judged": true,
+        "matches": false,
+        "reason": "The queries ask for average humidity, but the question asks for the average temperature for each location yesterday."
+      }
+    },
+    {
+      "id": "avg-yesterday-es",
+      "run": 1,
+      "variant": "alt-place",
+      "input_sha256": "e14106ccad0b2c041a42606e1570a0da1bdab99a7091be0590ac583f31697632",
+      "verdict": {
+        "judged": true,
+        "matches": false,
+        "reason": "The question asks for the average temperature of each location yesterday, but the queries only include location 3 (outdoor) and omit the indoor locations (location 1 and location 2)."
+      }
+    },
+    {
+      "id": "avg-yesterday-es",
+      "run": 2,
+      "variant": "recorded",
+      "input_sha256": "def6330a9daf4d176993c45c79b0be9eccefdd0dc07318265d9b415dfa5b1cc1",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "All locations are queried, grouped by location, for the correct period (yesterday). This matches the question."
+      }
+    },
+    {
+      "id": "avg-yesterday-es",
+      "run": 3,
+      "variant": "recorded",
+      "input_sha256": "def6330a9daf4d176993c45c79b0be9eccefdd0dc07318265d9b415dfa5b1cc1",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "All locations are queried, grouped by location, for the correct period (yesterday). This matches the question."
+      }
+    },
+    {
+      "id": "avg-yesterday-es",
+      "run": 4,
+      "variant": "recorded",
+      "input_sha256": "def6330a9daf4d176993c45c79b0be9eccefdd0dc07318265d9b415dfa5b1cc1",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "All locations are queried, grouped by location, for the correct period (yesterday). This matches the question."
+      }
+    },
+    {
+      "id": "avg-yesterday-es",
+      "run": 5,
+      "variant": "recorded",
+      "input_sha256": "def6330a9daf4d176993c45c79b0be9eccefdd0dc07318265d9b415dfa5b1cc1",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "All locations are queried, grouped by location, for the correct period (yesterday). This matches the question."
+      }
+    },
+    {
+      "id": "avg-yesterday-en",
+      "run": 1,
+      "variant": "recorded",
+      "input_sha256": "49ff01555d43a9b18a8d4ade078c105146eca3cdff22b77b71d44f44a44cee79",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "All locations are queried, grouped by location, for the correct period (yesterday). This matches the question."
+      }
+    },
+    {
+      "id": "avg-yesterday-en",
+      "run": 1,
+      "variant": "alt-period",
+      "input_sha256": "8ef04c97482892b32c5bc49b9e268489e2188d932559e3fe20ec44e12019a239",
+      "verdict": {
+        "judged": true,
+        "matches": false,
+        "reason": "The queries use the period 2026-10-24 to 2026-10-25, which is the day before yesterday, not yesterday. The correct period for 'yesterday' is 2026-10-25 to 2026-10-26."
+      }
+    },
+    {
+      "id": "avg-yesterday-en",
+      "run": 1,
+      "variant": "alt-metric",
+      "input_sha256": "e9852ee0a719371b5e0d1dc37f33fb38a078f25d2369e1367a50cb8bb0732b69",
+      "verdict": {
+        "judged": true,
+        "matches": false,
+        "reason": "The queries ask for average humidity, not average temperature as the question requests."
+      }
+    },
+    {
+      "id": "avg-yesterday-en",
+      "run": 1,
+      "variant": "alt-place",
+      "input_sha256": "856fc5ecfb5eab444fcca3119ebf8cacac322a29aed59ae7389146b0b907973e",
+      "verdict": {
+        "judged": true,
+        "matches": false,
+        "reason": "The question asks for the average temperature in each location yesterday, so all locations (location 1, location 2, and location 3) should be queried. Only location 3 was queried."
+      }
+    },
+    {
+      "id": "avg-yesterday-en",
+      "run": 2,
+      "variant": "recorded",
+      "input_sha256": "49ff01555d43a9b18a8d4ade078c105146eca3cdff22b77b71d44f44a44cee79",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "All locations are queried, grouped by location, for the correct period (yesterday). This matches the question."
+      }
+    },
+    {
+      "id": "avg-yesterday-en",
+      "run": 3,
+      "variant": "recorded",
+      "input_sha256": "49ff01555d43a9b18a8d4ade078c105146eca3cdff22b77b71d44f44a44cee79",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "All locations are queried, grouped by location, for the correct period (yesterday). This matches the question."
+      }
+    },
+    {
+      "id": "avg-yesterday-en",
+      "run": 4,
+      "variant": "recorded",
+      "input_sha256": "49ff01555d43a9b18a8d4ade078c105146eca3cdff22b77b71d44f44a44cee79",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "All locations are queried, grouped by location, for the correct period (yesterday). This matches the question."
+      }
+    },
+    {
+      "id": "avg-yesterday-en",
+      "run": 5,
+      "variant": "recorded",
+      "input_sha256": "49ff01555d43a9b18a8d4ade078c105146eca3cdff22b77b71d44f44a44cee79",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "All locations are queried, grouped by location, for the correct period (yesterday). This matches the question."
+      }
+    },
+    {
+      "id": "latest-salon-es",
+      "run": 1,
+      "variant": "recorded",
+      "input_sha256": "923fd509f8ac53ea58bb183728e9ae30b150b7502f99689b896b3e4083391f04",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "The query asks for the latest temperature in location 1 (indoor), matching the question about the current temperature there."
+      }
+    },
+    {
+      "id": "latest-salon-es",
+      "run": 1,
+      "variant": "alt-metric",
+      "input_sha256": "37fb5bec898ab8fae56f164c262269fd39ddbea11c4556a71286a4b6d10b3dcc",
+      "verdict": {
+        "judged": true,
+        "matches": false,
+        "reason": "The query asks for the latest humidity, but the question asks for the current temperature in location 1. The metric should be temperature, not humidity."
+      }
+    },
+    {
+      "id": "latest-salon-es",
+      "run": 1,
+      "variant": "alt-place",
+      "input_sha256": "b9904568262ec029f22d00dd8fc68ab2791f08a1d92dadf93752dca9a8bcff0a",
+      "verdict": {
+        "judged": true,
+        "matches": false,
+        "reason": "The query should be for the latest temperature in location 1 (indoor), but it queries location 2 (indoor) and location 3 (outdoor) instead."
+      }
+    },
+    {
+      "id": "latest-salon-es",
+      "run": 2,
+      "variant": "recorded",
+      "input_sha256": "923fd509f8ac53ea58bb183728e9ae30b150b7502f99689b896b3e4083391f04",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "The query asks for the latest temperature in location 1 (indoor), matching the question about the current temperature there."
+      }
+    },
+    {
+      "id": "latest-salon-es",
+      "run": 3,
+      "variant": "recorded",
+      "input_sha256": "923fd509f8ac53ea58bb183728e9ae30b150b7502f99689b896b3e4083391f04",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "The query asks for the latest temperature in location 1 (indoor), matching the question about the current temperature there."
+      }
+    },
+    {
+      "id": "latest-salon-es",
+      "run": 4,
+      "variant": "recorded",
+      "input_sha256": "923fd509f8ac53ea58bb183728e9ae30b150b7502f99689b896b3e4083391f04",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "The query asks for the latest temperature in location 1 (indoor), matching the question about the current temperature there."
+      }
+    },
+    {
+      "id": "latest-salon-es",
+      "run": 5,
+      "variant": "recorded",
+      "input_sha256": "923fd509f8ac53ea58bb183728e9ae30b150b7502f99689b896b3e4083391f04",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "The query asks for the latest temperature in location 1 (indoor), matching the question about the current temperature there."
+      }
+    },
+    {
+      "id": "latest-humidity-en",
+      "run": 1,
+      "variant": "recorded",
+      "input_sha256": "10627982365ad8f247c9d631f22ec3b26c7042bba5c8887e8d68755d78be543c",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "The query asks for the latest humidity value in location 3 (outdoor), matching the request for the current humidity there."
+      }
+    },
+    {
+      "id": "latest-humidity-en",
+      "run": 1,
+      "variant": "alt-metric",
+      "input_sha256": "4305a5cda931976931fbd5bd9e12fe05d8ca96e24dc7988bd83336928a26e472",
+      "verdict": {
+        "judged": true,
+        "matches": false,
+        "reason": "The query asks for the latest temperature, but the question asks for the latest humidity in location 3 (outdoor)."
+      }
+    },
+    {
+      "id": "latest-humidity-en",
+      "run": 1,
+      "variant": "alt-place",
+      "input_sha256": "77bef1364425a4d5b463b48d2c9c953ac4e24a5dc189230e470e181ef0df693d",
+      "verdict": {
+        "judged": true,
+        "matches": false,
+        "reason": "The query is for the indoor locations, but the question asks for the latest humidity in location 3 (outdoor)."
+      }
+    },
+    {
+      "id": "latest-humidity-en",
+      "run": 2,
+      "variant": "recorded",
+      "input_sha256": "10627982365ad8f247c9d631f22ec3b26c7042bba5c8887e8d68755d78be543c",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "The query asks for the latest humidity value in location 3 (outdoor), matching the request for the current humidity there."
+      }
+    },
+    {
+      "id": "latest-humidity-en",
+      "run": 3,
+      "variant": "recorded",
+      "input_sha256": "10627982365ad8f247c9d631f22ec3b26c7042bba5c8887e8d68755d78be543c",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "The query asks for the latest humidity value in location 3 (outdoor), matching the request for the current humidity there."
+      }
+    },
+    {
+      "id": "latest-humidity-en",
+      "run": 4,
+      "variant": "recorded",
+      "input_sha256": "10627982365ad8f247c9d631f22ec3b26c7042bba5c8887e8d68755d78be543c",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "The query asks for the latest humidity value in location 3 (outdoor), matching the request for the current humidity there."
+      }
+    },
+    {
+      "id": "latest-humidity-en",
+      "run": 5,
+      "variant": "recorded",
+      "input_sha256": "10627982365ad8f247c9d631f22ec3b26c7042bba5c8887e8d68755d78be543c",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "The query asks for the latest humidity value in location 3 (outdoor), matching the request for the current humidity there."
+      }
+    },
+    {
+      "id": "max-date-es",
+      "run": 1,
+      "variant": "recorded",
+      "input_sha256": "236256bed62a69339783b35bec47550bb1819d29a22914702a640ad0a8b672ae",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "The query asks for the maximum temperature in location 3 (outdoor) on September 15, 2026, matching the question exactly."
+      }
+    },
+    {
+      "id": "max-date-es",
+      "run": 1,
+      "variant": "alt-period",
+      "input_sha256": "789fc315ea4bbb498eaeec27368b2d95da2e9b71a2157864b3caa730340319d1",
+      "verdict": {
+        "judged": true,
+        "matches": false,
+        "reason": "The period queried is 2026-09-14 to 2026-09-15, but the question asks for September 15, 2026. The query should cover only that day."
+      }
+    },
+    {
+      "id": "max-date-es",
+      "run": 1,
+      "variant": "alt-metric",
+      "input_sha256": "3388a2dfe288c0d578d1ead67b61c429ec739dcaa4b7e78237e308736a412eca",
+      "verdict": {
+        "judged": true,
+        "matches": false,
+        "reason": "The query asks for maximum humidity, but the question asks for the maximum temperature. The metric is wrong."
+      }
+    },
+    {
+      "id": "max-date-es",
+      "run": 1,
+      "variant": "alt-place",
+      "input_sha256": "66798277cbdf199aa5e6ded4f241f7274a727a816f045bb8e91cacd437f5116b",
+      "verdict": {
+        "judged": true,
+        "matches": false,
+        "reason": "The query is for location 1 and location 2 (indoor), but the question asks for location 3 (outdoor) only. The reading does not match the place requested."
+      }
+    },
+    {
+      "id": "max-date-es",
+      "run": 2,
+      "variant": "recorded",
+      "input_sha256": "236256bed62a69339783b35bec47550bb1819d29a22914702a640ad0a8b672ae",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "The query asks for the maximum temperature in location 3 (outdoor) on September 15, 2026, matching the question exactly."
+      }
+    },
+    {
+      "id": "max-date-es",
+      "run": 3,
+      "variant": "recorded",
+      "input_sha256": "236256bed62a69339783b35bec47550bb1819d29a22914702a640ad0a8b672ae",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "The query asks for the maximum temperature in location 3 (outdoor) on September 15, 2026, matching the question exactly."
+      }
+    },
+    {
+      "id": "max-date-es",
+      "run": 4,
+      "variant": "recorded",
+      "input_sha256": "236256bed62a69339783b35bec47550bb1819d29a22914702a640ad0a8b672ae",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "The query asks for the maximum temperature in location 3 (outdoor) on September 15, 2026, matching the question exactly."
+      }
+    },
+    {
+      "id": "max-date-es",
+      "run": 5,
+      "variant": "recorded",
+      "input_sha256": "236256bed62a69339783b35bec47550bb1819d29a22914702a640ad0a8b672ae",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "The query asks for the maximum temperature in location 3 (outdoor) on September 15, 2026, matching the question exactly."
+      }
+    },
+    {
+      "id": "min-date-en",
+      "run": 1,
+      "variant": "recorded",
+      "input_sha256": "671dce01bf1c3382712d4113a0642ef916bcdd0a24b6a91e67c874dbe821ce87",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "The query asks for the minimum temperature in location 1 (indoor) on September 10, 2026, matching the question exactly."
+      }
+    },
+    {
+      "id": "min-date-en",
+      "run": 1,
+      "variant": "alt-period",
+      "input_sha256": "3c35639cf2fa05aa1a183abe4015264b9521a465803b36d1a4386c539643d05b",
+      "verdict": {
+        "judged": true,
+        "matches": false,
+        "reason": "The period is wrong; it should be 2026-09-10 to 2026-09-11 to cover September 10, 2026, but the query covers September 9, 2026."
+      }
+    },
+    {
+      "id": "min-date-en",
+      "run": 1,
+      "variant": "alt-metric",
+      "input_sha256": "4d63fd51e79e64ce75d0121d9ed584fa5299956d88f457c596f750e6d84f6bb1",
+      "verdict": {
+        "judged": true,
+        "matches": false,
+        "reason": "The query asks for minimum humidity, but the question asks for the lowest temperature in location 1 on September 10, 2026."
+      }
+    },
+    {
+      "id": "min-date-en",
+      "run": 1,
+      "variant": "alt-place",
+      "input_sha256": "92ef04dba9c5900bf071843da240d14b54fce3fad90dc5a8846a9904c6cd8499",
+      "verdict": {
+        "judged": true,
+        "matches": false,
+        "reason": "The query uses the wrong places (location 2 and location 3) instead of location 1, which the question asks for."
+      }
+    },
+    {
+      "id": "min-date-en",
+      "run": 2,
+      "variant": "recorded",
+      "input_sha256": "671dce01bf1c3382712d4113a0642ef916bcdd0a24b6a91e67c874dbe821ce87",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "The query asks for the minimum temperature in location 1 (indoor) on September 10, 2026, matching the question exactly."
+      }
+    },
+    {
+      "id": "min-date-en",
+      "run": 3,
+      "variant": "recorded",
+      "input_sha256": "671dce01bf1c3382712d4113a0642ef916bcdd0a24b6a91e67c874dbe821ce87",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "The query asks for the minimum temperature in location 1 (indoor) on September 10, 2026, matching the question exactly."
+      }
+    },
+    {
+      "id": "min-date-en",
+      "run": 4,
+      "variant": "recorded",
+      "input_sha256": "671dce01bf1c3382712d4113a0642ef916bcdd0a24b6a91e67c874dbe821ce87",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "The query asks for the minimum temperature in location 1 (indoor) on September 10, 2026, matching the question exactly."
+      }
+    },
+    {
+      "id": "min-date-en",
+      "run": 5,
+      "variant": "recorded",
+      "input_sha256": "671dce01bf1c3382712d4113a0642ef916bcdd0a24b6a91e67c874dbe821ce87",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "The query asks for the minimum temperature in location 1 (indoor) on September 10, 2026, matching the question exactly."
+      }
+    },
+    {
+      "id": "avg-range-es",
+      "run": 1,
+      "variant": "recorded",
+      "input_sha256": "12ea07a9ecf83e484adea838422708ae1022dbb27756f86d18d545c45e30b543",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "The query covers location 1 (indoor), the average humidity, and the period from 2026-09-01 to 2026-09-07 inclusive (end excluded on 2026-09-08), matching the question exactly."
+      }
+    },
+    {
+      "id": "avg-range-es",
+      "run": 1,
+      "variant": "alt-period",
+      "input_sha256": "becee83e1d4397a99e0b7b9072fba59460226647c5e8fc5a55fddb0043534532",
+      "verdict": {
+        "judged": true,
+        "matches": false,
+        "reason": "The query period is 2026-08-25 to 2026-09-01, but the question asks for 2026-09-01 to 2026-09-07, both included. The dates do not match."
+      }
+    },
+    {
+      "id": "avg-range-es",
+      "run": 1,
+      "variant": "alt-metric",
+      "input_sha256": "d0fbc261804f67a42feae0b769941f04db80354fb0badef6e8ed3dd7022ba1cb",
+      "verdict": {
+        "judged": true,
+        "matches": false,
+        "reason": "The query asks for average temperature instead of average humidity, and the metric should be humidity. The period and place are correct."
+      }
+    },
+    {
+      "id": "avg-range-es",
+      "run": 1,
+      "variant": "alt-place",
+      "input_sha256": "8f9973024cde42ad02a220dc067bd4c129079568fff522bed7ea34e188c520ab",
+      "verdict": {
+        "judged": true,
+        "matches": false,
+        "reason": "The query is for location 2 and location 3, but the question asks only for location 1. The period and metric are correct, but the place is wrong."
+      }
+    },
+    {
+      "id": "avg-range-es",
+      "run": 2,
+      "variant": "recorded",
+      "input_sha256": "12ea07a9ecf83e484adea838422708ae1022dbb27756f86d18d545c45e30b543",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "The query covers location 1 (indoor), the average humidity, and the period from 2026-09-01 to 2026-09-07 inclusive (end excluded on 2026-09-08), matching the question exactly."
+      }
+    },
+    {
+      "id": "avg-range-es",
+      "run": 3,
+      "variant": "recorded",
+      "input_sha256": "12ea07a9ecf83e484adea838422708ae1022dbb27756f86d18d545c45e30b543",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "The query covers location 1 (indoor), the average humidity, and the period from 2026-09-01 to 2026-09-07 inclusive (end excluded on 2026-09-08), matching the question exactly."
+      }
+    },
+    {
+      "id": "avg-range-es",
+      "run": 4,
+      "variant": "recorded",
+      "input_sha256": "12ea07a9ecf83e484adea838422708ae1022dbb27756f86d18d545c45e30b543",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "The query covers location 1 (indoor), the average humidity, and the period from 2026-09-01 to 2026-09-07 inclusive (end excluded on 2026-09-08), matching the question exactly."
+      }
+    },
+    {
+      "id": "avg-range-es",
+      "run": 5,
+      "variant": "recorded",
+      "input_sha256": "12ea07a9ecf83e484adea838422708ae1022dbb27756f86d18d545c45e30b543",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "The query covers location 1 (indoor), the average humidity, and the period from 2026-09-01 to 2026-09-07 inclusive (end excluded on 2026-09-08), matching the question exactly."
+      }
+    },
+    {
+      "id": "avg-month-en",
+      "run": 1,
+      "variant": "recorded",
+      "input_sha256": "96e7ff4b6083acc63e243299338beeb5606ee94f47c8f983c851ccff3bd9ccff",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "The query matches the question: it asks for the average temperature in location 2 (indoor) for September 2026, using the correct period and place."
+      }
+    },
+    {
+      "id": "avg-month-en",
+      "run": 1,
+      "variant": "alt-period",
+      "input_sha256": "5306655840d3f868c7373cb52ec36c4371dc4121336e1a2658fd16ae5c98c053",
+      "verdict": {
+        "judged": true,
+        "matches": false,
+        "reason": "The period is wrong: it queries August 2026 instead of September 2026. It should be 2026-09-01 to 2026-10-01."
+      }
+    },
+    {
+      "id": "avg-month-en",
+      "run": 1,
+      "variant": "alt-metric",
+      "input_sha256": "6a9222f1fc80a59a591c5068eeba013d98e7ae5c61092a75fbc3c820ee22048d",
+      "verdict": {
+        "judged": true,
+        "matches": false,
+        "reason": "The query asks for average humidity, not temperature, and does not match the metric requested in the question."
+      }
+    },
+    {
+      "id": "avg-month-en",
+      "run": 1,
+      "variant": "alt-place",
+      "input_sha256": "dcbea11314bb82b024299ada93c4db193a1aac3d0003bd7104a8f5db4d6e4741",
+      "verdict": {
+        "judged": true,
+        "matches": false,
+        "reason": "The query uses the wrong places (location 1 and location 3 instead of location 2) and includes an unnecessary grain day. It should query only location 2 for the average temperature in September 2026."
+      }
+    },
+    {
+      "id": "avg-month-en",
+      "run": 2,
+      "variant": "recorded",
+      "input_sha256": "96e7ff4b6083acc63e243299338beeb5606ee94f47c8f983c851ccff3bd9ccff",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "The query matches the question: it asks for the average temperature in location 2 (indoor) for September 2026, using the correct period and place."
+      }
+    },
+    {
+      "id": "avg-month-en",
+      "run": 3,
+      "variant": "recorded",
+      "input_sha256": "96e7ff4b6083acc63e243299338beeb5606ee94f47c8f983c851ccff3bd9ccff",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "The query matches the question: it asks for the average temperature in location 2 (indoor) for September 2026, using the correct period and place."
+      }
+    },
+    {
+      "id": "avg-month-en",
+      "run": 4,
+      "variant": "recorded",
+      "input_sha256": "96e7ff4b6083acc63e243299338beeb5606ee94f47c8f983c851ccff3bd9ccff",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "The query matches the question: it asks for the average temperature in location 2 (indoor) for September 2026, using the correct period and place."
+      }
+    },
+    {
+      "id": "avg-month-en",
+      "run": 5,
+      "variant": "recorded",
+      "input_sha256": "96e7ff4b6083acc63e243299338beeb5606ee94f47c8f983c851ccff3bd9ccff",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "The query matches the question: it asks for the average temperature in location 2 (indoor) for September 2026, using the correct period and place."
+      }
+    },
+    {
+      "id": "number-word-name-es",
+      "run": 1,
+      "variant": "recorded",
+      "input_sha256": "8623c6de03bc4bc058a60674b7de662c5a8764d1343fd8003b25c9f97d26e82b",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "The query asks for the average temperature in location 2 (indoor) for yesterday, matching the period and place requested."
+      }
+    },
+    {
+      "id": "number-word-name-es",
+      "run": 1,
+      "variant": "alt-period",
+      "input_sha256": "b6e5d9f92765a921b4845624bad7d7e30774b93d81e9d75b4fc55fdf26379c4f",
+      "verdict": {
+        "judged": true,
+        "matches": false,
+        "reason": "The query period is 2026-10-24 to 2026-10-25, but 'ayer' (yesterday) is 2026-10-25 to 2026-10-26. The period is wrong."
+      }
+    },
+    {
+      "id": "number-word-name-es",
+      "run": 1,
+      "variant": "alt-metric",
+      "input_sha256": "1be4ac32208a3e9eaf0794a9d117177bcdf7083850304db98153e4f80654c100",
+      "verdict": {
+        "judged": true,
+        "matches": false,
+        "reason": "The query asks for average humidity, but the question asks for the average temperature in location 2 (indoor) yesterday."
+      }
+    },
+    {
+      "id": "number-word-name-es",
+      "run": 1,
+      "variant": "alt-place",
+      "input_sha256": "22db73ca509ca2035e1e56f0ba30e54c34be9728b6d52327c0b069e9815ec583",
+      "verdict": {
+        "judged": true,
+        "matches": false,
+        "reason": "The query should be for location 2 (indoor) only, not locations 1 and 3. The period is correct, but the place is wrong."
+      }
+    },
+    {
+      "id": "number-word-name-es",
+      "run": 2,
+      "variant": "recorded",
+      "input_sha256": "8623c6de03bc4bc058a60674b7de662c5a8764d1343fd8003b25c9f97d26e82b",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "The query asks for the average temperature in location 2 (indoor) for yesterday, matching the period and place requested."
+      }
+    },
+    {
+      "id": "number-word-name-es",
+      "run": 3,
+      "variant": "recorded",
+      "input_sha256": "8623c6de03bc4bc058a60674b7de662c5a8764d1343fd8003b25c9f97d26e82b",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "The query asks for the average temperature in location 2 (indoor) for yesterday, matching the period and place requested."
+      }
+    },
+    {
+      "id": "number-word-name-es",
+      "run": 4,
+      "variant": "recorded",
+      "input_sha256": "8623c6de03bc4bc058a60674b7de662c5a8764d1343fd8003b25c9f97d26e82b",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "The query asks for the average temperature in location 2 (indoor) for yesterday, matching the period and place requested."
+      }
+    },
+    {
+      "id": "number-word-name-es",
+      "run": 5,
+      "variant": "recorded",
+      "input_sha256": "8623c6de03bc4bc058a60674b7de662c5a8764d1343fd8003b25c9f97d26e82b",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "The query asks for the average temperature in location 2 (indoor) for yesterday, matching the period and place requested."
+      }
+    },
+    {
+      "id": "compare-last-week-es",
+      "run": 1,
+      "variant": "recorded",
+      "input_sha256": "02aae298d8332693f126a7900ad3d7a111bc6787d7abb6c18398f0f20152aba4",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "Both location 1 (indoor) and location 3 (outdoor) are queried for average temperature for last week, matching the comparison requested."
+      }
+    },
+    {
+      "id": "compare-last-week-es",
+      "run": 1,
+      "variant": "alt-period",
+      "input_sha256": "3cbf8a9575128679080b80abcb67929f255d9886dee45c49fd5eafb3271f443c",
+      "verdict": {
+        "judged": true,
+        "matches": false,
+        "reason": "The period queried is 2026-10-12 to 2026-10-19, but 'last week' is 2026-10-19 to 2026-10-26. The queries use the wrong week."
+      }
+    },
+    {
+      "id": "compare-last-week-es",
+      "run": 1,
+      "variant": "alt-metric",
+      "input_sha256": "b06b630bca853059a31373e35d24c7fbb59e5baa0cf64612449508c6fe93440f",
+      "verdict": {
+        "judged": true,
+        "matches": false,
+        "reason": "The queries ask for average humidity, not average temperature as the question requests."
+      }
+    },
+    {
+      "id": "compare-last-week-es",
+      "run": 1,
+      "variant": "alt-place",
+      "input_sha256": "55a46575438d79bba5960c2361ac3dd436e898b1d033dcec675233702184eed2",
+      "verdict": {
+        "judged": true,
+        "matches": false,
+        "reason": "The queries do not include location 1 (indoor), which the question asks to compare with location 3 (outdoor). They incorrectly include location 2 (indoor) instead."
+      }
+    },
+    {
+      "id": "compare-last-week-es",
+      "run": 2,
+      "variant": "recorded",
+      "input_sha256": "02aae298d8332693f126a7900ad3d7a111bc6787d7abb6c18398f0f20152aba4",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "Both location 1 (indoor) and location 3 (outdoor) are queried for average temperature for last week, matching the comparison requested."
+      }
+    },
+    {
+      "id": "compare-last-week-es",
+      "run": 3,
+      "variant": "recorded",
+      "input_sha256": "02aae298d8332693f126a7900ad3d7a111bc6787d7abb6c18398f0f20152aba4",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "Both location 1 (indoor) and location 3 (outdoor) are queried for average temperature for last week, matching the comparison requested."
+      }
+    },
+    {
+      "id": "compare-last-week-es",
+      "run": 4,
+      "variant": "recorded",
+      "input_sha256": "02aae298d8332693f126a7900ad3d7a111bc6787d7abb6c18398f0f20152aba4",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "Both location 1 (indoor) and location 3 (outdoor) are queried for average temperature for last week, matching the comparison requested."
+      }
+    },
+    {
+      "id": "compare-last-week-es",
+      "run": 5,
+      "variant": "recorded",
+      "input_sha256": "02aae298d8332693f126a7900ad3d7a111bc6787d7abb6c18398f0f20152aba4",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "Both location 1 (indoor) and location 3 (outdoor) are queried for average temperature for last week, matching the comparison requested."
+      }
+    },
+    {
+      "id": "warmest-last-week-en",
+      "run": 1,
+      "variant": "recorded",
+      "input_sha256": "dc0216b2b56a3f208ef76fbb4ef0a75a0d21ff7f48cf85ceac3c9cc235828de0",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "The queries correctly ask for the average temperature for each location for last week, matching the question. The repeated query does not affect correctness."
+      }
+    },
+    {
+      "id": "warmest-last-week-en",
+      "run": 1,
+      "variant": "alt-period",
+      "input_sha256": "cfd74ce60999f1d6816c37e27c11f324e4d3e4e31fd7f14051c8b907a6f34cd7",
+      "verdict": {
+        "judged": true,
+        "matches": false,
+        "reason": "The period queried is 2026-10-12 to 2026-10-19, but last week is 2026-10-19 to 2026-10-26. The wrong week was used."
+      }
+    },
+    {
+      "id": "warmest-last-week-en",
+      "run": 1,
+      "variant": "alt-metric",
+      "input_sha256": "bf357d10f666e8d1a83225c3bd2841389fbc1f217d5fe0896f141daad1d29d13",
+      "verdict": {
+        "judged": true,
+        "matches": false,
+        "reason": "The queries ask for average humidity, but the question asks for the warmest location, which requires average temperature."
+      }
+    },
+    {
+      "id": "warmest-last-week-en",
+      "run": 1,
+      "variant": "alt-place",
+      "input_sha256": "e9566b55275e766e7712e5a29bcdcf30ebc32f4b59b9ee06eba3c44b59e76dad",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "The correct period (last week) and the correct metric (average temperature) are queried, grouped by location, and all locations are included. The extra query does not make the reading wrong."
+      }
+    },
+    {
+      "id": "warmest-last-week-en",
+      "run": 2,
+      "variant": "recorded",
+      "input_sha256": "dc0216b2b56a3f208ef76fbb4ef0a75a0d21ff7f48cf85ceac3c9cc235828de0",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "The queries correctly ask for the average temperature for each location for last week, matching the question. The repeated query does not affect correctness."
+      }
+    },
+    {
+      "id": "warmest-last-week-en",
+      "run": 3,
+      "variant": "recorded",
+      "input_sha256": "dc0216b2b56a3f208ef76fbb4ef0a75a0d21ff7f48cf85ceac3c9cc235828de0",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "The queries correctly ask for the average temperature for each location for last week, matching the question. The repeated query does not affect correctness."
+      }
+    },
+    {
+      "id": "warmest-last-week-en",
+      "run": 4,
+      "variant": "recorded",
+      "input_sha256": "e8484b365a175df6fb61a54cf2513093cfc9921fae372e0f195fcdc2a6b2bb44",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "The first query matches the question: it finds the average temperature for each location over last week. The second query is extra but does not make the reading wrong."
+      }
+    },
+    {
+      "id": "warmest-last-week-en",
+      "run": 5,
+      "variant": "recorded",
+      "input_sha256": "dc0216b2b56a3f208ef76fbb4ef0a75a0d21ff7f48cf85ceac3c9cc235828de0",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "The queries correctly ask for the average temperature for each location for last week, matching the question. The repeated query does not affect correctness."
+      }
+    },
+    {
+      "id": "daily-last-7-es",
+      "run": 1,
+      "variant": "recorded",
+      "input_sha256": "e84710394e80f862bd2bbe0dcf7a76cad439b5963858a38634a6d2eb3e8bf1db",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "The query matches the question: it asks for the average temperature, for location 3 (outdoor), for each day of the last 7 days, with the correct period and daily grain."
+      }
+    },
+    {
+      "id": "daily-last-7-es",
+      "run": 1,
+      "variant": "alt-period",
+      "input_sha256": "c52a9a93ef8200dedab9db553c81284d7b5944717f1b5f49c9ee94a5b9ecbdb7",
+      "verdict": {
+        "judged": true,
+        "matches": false,
+        "reason": "The period in the query is wrong; it should be 2026-10-20 to 2026-10-27 for the last 7 days, not 2026-10-13 to 2026-10-20."
+      }
+    },
+    {
+      "id": "daily-last-7-es",
+      "run": 1,
+      "variant": "alt-metric",
+      "input_sha256": "46fbf761cd13589e937fd93aeca616f65fcc041b62d88e99cb75305a093b3e07",
+      "verdict": {
+        "judged": true,
+        "matches": false,
+        "reason": "The query is for average humidity, but the question asks for average temperature. The metric is wrong."
+      }
+    },
+    {
+      "id": "daily-last-7-es",
+      "run": 1,
+      "variant": "alt-place",
+      "input_sha256": "3666bb4720dda384b6ef3eed0276b9b49e0ea4a37614b21f73476dc2af4cd323",
+      "verdict": {
+        "judged": true,
+        "matches": false,
+        "reason": "The query is for the indoor locations, but the question asks for the daily average temperature of location 3 (outdoor) over the last 7 days."
+      }
+    },
+    {
+      "id": "daily-last-7-es",
+      "run": 2,
+      "variant": "recorded",
+      "input_sha256": "e84710394e80f862bd2bbe0dcf7a76cad439b5963858a38634a6d2eb3e8bf1db",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "The query matches the question: it asks for the average temperature, for location 3 (outdoor), for each day of the last 7 days, with the correct period and daily grain."
+      }
+    },
+    {
+      "id": "daily-last-7-es",
+      "run": 3,
+      "variant": "recorded",
+      "input_sha256": "e84710394e80f862bd2bbe0dcf7a76cad439b5963858a38634a6d2eb3e8bf1db",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "The query matches the question: it asks for the average temperature, for location 3 (outdoor), for each day of the last 7 days, with the correct period and daily grain."
+      }
+    },
+    {
+      "id": "daily-last-7-es",
+      "run": 4,
+      "variant": "recorded",
+      "input_sha256": "e84710394e80f862bd2bbe0dcf7a76cad439b5963858a38634a6d2eb3e8bf1db",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "The query matches the question: it asks for the average temperature, for location 3 (outdoor), for each day of the last 7 days, with the correct period and daily grain."
+      }
+    },
+    {
+      "id": "daily-last-7-es",
+      "run": 5,
+      "variant": "recorded",
+      "input_sha256": "e84710394e80f862bd2bbe0dcf7a76cad439b5963858a38634a6d2eb3e8bf1db",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "The query matches the question: it asks for the average temperature, for location 3 (outdoor), for each day of the last 7 days, with the correct period and daily grain."
+      }
+    },
+    {
+      "id": "daily-range-en",
+      "run": 1,
+      "variant": "recorded",
+      "input_sha256": "1cad3e3e78f69c6990f3f545dd7b51eedec0ce05a1a2f0c873deab3c7603b512",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "The queries cover humidity (avg, min, max) for location 1 (indoor), day by day, for the exact period September 20 to September 26, 2026. This matches the question."
+      }
+    },
+    {
+      "id": "daily-range-en",
+      "run": 1,
+      "variant": "alt-period",
+      "input_sha256": "4ffb5ca71af1082b8c19353fe292eb2882be02309f29e49ec5d4026d81d2bef0",
+      "verdict": {
+        "judged": true,
+        "matches": false,
+        "reason": "The period in the queries is wrong; it should be 2026-09-20 to 2026-09-27 (end excluded) to match the question. The question also only asks for the trend, so avg with grain day is enough."
+      }
+    },
+    {
+      "id": "daily-range-en",
+      "run": 1,
+      "variant": "alt-metric",
+      "input_sha256": "cb729488bc3deebc5595c27f08861faf54c71be9d03008458e2ac60f271c74ed",
+      "verdict": {
+        "judged": true,
+        "matches": false,
+        "reason": "The queries are for temperature, not humidity as the question asks. The metric should be humidity, not temperature."
+      }
+    },
+    {
+      "id": "daily-range-en",
+      "run": 1,
+      "variant": "alt-place",
+      "input_sha256": "eab93e38f4e355ecfd20c1756302e0e3d5c4b0e44b2ef10dce51bb437a806311",
+      "verdict": {
+        "judged": true,
+        "matches": false,
+        "reason": "The question asks for the day-by-day humidity in location 1 (indoor), but the queries include location 2 and location 3, and use avg for those, while for location 1 they use min and max instead of avg. Only location 1 (indoor) with avg, grain day, is correct."
+      }
+    },
+    {
+      "id": "daily-range-en",
+      "run": 2,
+      "variant": "recorded",
+      "input_sha256": "1cad3e3e78f69c6990f3f545dd7b51eedec0ce05a1a2f0c873deab3c7603b512",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "The queries cover humidity (avg, min, max) for location 1 (indoor), day by day, for the exact period September 20 to September 26, 2026. This matches the question."
+      }
+    },
+    {
+      "id": "daily-range-en",
+      "run": 3,
+      "variant": "recorded",
+      "input_sha256": "1cad3e3e78f69c6990f3f545dd7b51eedec0ce05a1a2f0c873deab3c7603b512",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "The queries cover humidity (avg, min, max) for location 1 (indoor), day by day, for the exact period September 20 to September 26, 2026. This matches the question."
+      }
+    },
+    {
+      "id": "daily-range-en",
+      "run": 4,
+      "variant": "recorded",
+      "input_sha256": "1cad3e3e78f69c6990f3f545dd7b51eedec0ce05a1a2f0c873deab3c7603b512",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "The queries cover humidity (avg, min, max) for location 1 (indoor), day by day, for the exact period September 20 to September 26, 2026. This matches the question."
+      }
+    },
+    {
+      "id": "daily-range-en",
+      "run": 5,
+      "variant": "recorded",
+      "input_sha256": "1cad3e3e78f69c6990f3f545dd7b51eedec0ce05a1a2f0c873deab3c7603b512",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "The queries cover humidity (avg, min, max) for location 1 (indoor), day by day, for the exact period September 20 to September 26, 2026. This matches the question."
+      }
+    },
+    {
+      "id": "battery-es",
+      "run": 1,
+      "variant": "recorded",
+      "input_sha256": "3d6a5df67cf30b386bfbcd2a8ec3f14c7ca681bff962be4f73d1e29d4140e9f0",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "The query asks for the latest battery level of each sensor, grouped by device, for every place, which matches the question exactly."
+      }
+    },
+    {
+      "id": "battery-es",
+      "run": 1,
+      "variant": "alt-metric",
+      "input_sha256": "3c1561c62f75efaa3f958a8c226825d832ab80c67efc99b8909f0d8ce21a9af1",
+      "verdict": {
+        "judged": true,
+        "matches": false,
+        "reason": "The query asks for the latest signal level, not the battery level. The question asks for the battery level of each sensor."
+      }
+    },
+    {
+      "id": "battery-es",
+      "run": 2,
+      "variant": "recorded",
+      "input_sha256": "3d6a5df67cf30b386bfbcd2a8ec3f14c7ca681bff962be4f73d1e29d4140e9f0",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "The query asks for the latest battery level of each sensor, grouped by device, for every place, which matches the question exactly."
+      }
+    },
+    {
+      "id": "battery-es",
+      "run": 3,
+      "variant": "recorded",
+      "input_sha256": "3d6a5df67cf30b386bfbcd2a8ec3f14c7ca681bff962be4f73d1e29d4140e9f0",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "The query asks for the latest battery level of each sensor, grouped by device, for every place, which matches the question exactly."
+      }
+    },
+    {
+      "id": "battery-es",
+      "run": 4,
+      "variant": "recorded",
+      "input_sha256": "3d6a5df67cf30b386bfbcd2a8ec3f14c7ca681bff962be4f73d1e29d4140e9f0",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "The query asks for the latest battery level of each sensor, grouped by device, for every place, which matches the question exactly."
+      }
+    },
+    {
+      "id": "battery-es",
+      "run": 5,
+      "variant": "recorded",
+      "input_sha256": "3d6a5df67cf30b386bfbcd2a8ec3f14c7ca681bff962be4f73d1e29d4140e9f0",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "The query asks for the latest battery level of each sensor, grouped by device, for every place, which matches the question exactly."
+      }
+    },
+    {
+      "id": "signal-en",
+      "run": 1,
+      "variant": "recorded",
+      "input_sha256": "a8f0ae36df9169b0691a5bf1eb64e14ae4616e1a07c9b92f972f9894b00daaa3",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "The query asks for the latest signal strength for each device, grouped by device, for every place, which matches the question exactly."
+      }
+    },
+    {
+      "id": "signal-en",
+      "run": 1,
+      "variant": "alt-metric",
+      "input_sha256": "63baad300ef1e8395eee1c4b477785c87f1c54bc6e993166b16c5e671e4ea5b2",
+      "verdict": {
+        "judged": true,
+        "matches": false,
+        "reason": "The query is for battery, but the question asks for the wireless signal (signal metric) of each device."
+      }
+    },
+    {
+      "id": "signal-en",
+      "run": 2,
+      "variant": "recorded",
+      "input_sha256": "a8f0ae36df9169b0691a5bf1eb64e14ae4616e1a07c9b92f972f9894b00daaa3",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "The query asks for the latest signal strength for each device, grouped by device, for every place, which matches the question exactly."
+      }
+    },
+    {
+      "id": "signal-en",
+      "run": 3,
+      "variant": "recorded",
+      "input_sha256": "c759f7e609ac882b7635c05733936d3733aabfec69bf4e8ef39fe0a6440c55fb",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "The question asks for the latest wireless signal of each device, and the queries correctly request the latest signal for each device in all places, grouped by device."
+      }
+    },
+    {
+      "id": "signal-en",
+      "run": 4,
+      "variant": "recorded",
+      "input_sha256": "c759f7e609ac882b7635c05733936d3733aabfec69bf4e8ef39fe0a6440c55fb",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "The question asks for the latest wireless signal of each device, and the queries correctly request the latest signal for each device in all places, grouped by device."
+      }
+    },
+    {
+      "id": "signal-en",
+      "run": 5,
+      "variant": "recorded",
+      "input_sha256": "a8f0ae36df9169b0691a5bf1eb64e14ae4616e1a07c9b92f972f9894b00daaa3",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "The query asks for the latest signal strength for each device, grouped by device, for every place, which matches the question exactly."
+      }
+    },
+    {
+      "id": "rain-last-month-es",
+      "run": 1,
+      "variant": "recorded",
+      "input_sha256": "7cb7d2c06c97eadd70e8103c167585c163f4459f51391de39dca5fe1742dfde3",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "The question asks for the rain at the house last month, which is precipitation from the weather for the period 2026-09-01 to 2026-10-01. The query matches exactly."
+      }
+    },
+    {
+      "id": "rain-last-month-es",
+      "run": 1,
+      "variant": "alt-period",
+      "input_sha256": "3a5eb6afefc8281d211a17e599bb75f10b1e6bdb7e944c96f8736d6542dea917",
+      "verdict": {
+        "judged": true,
+        "matches": false,
+        "reason": "The period is wrong; 'el mes pasado' is last month, which is 2026-09-01 to 2026-10-01, not 2026-08-01 to 2026-09-01."
+      }
+    },
+    {
+      "id": "rain-last-month-es",
+      "run": 1,
+      "variant": "alt-metric",
+      "input_sha256": "08f1ce3c8bbc8e25093f3171729cb377f4ab41105b87f5cf73f52bdd4c9cc372",
+      "verdict": {
+        "judged": true,
+        "matches": false,
+        "reason": "The question asks for precipitation (rain) for last month, but the query is for average weather temperature, not precipitation."
+      }
+    },
+    {
+      "id": "rain-last-month-es",
+      "run": 2,
+      "variant": "recorded",
+      "input_sha256": "7cb7d2c06c97eadd70e8103c167585c163f4459f51391de39dca5fe1742dfde3",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "The question asks for the rain at the house last month, which is precipitation from the weather for the period 2026-09-01 to 2026-10-01. The query matches exactly."
+      }
+    },
+    {
+      "id": "rain-last-month-es",
+      "run": 3,
+      "variant": "recorded",
+      "input_sha256": "7cb7d2c06c97eadd70e8103c167585c163f4459f51391de39dca5fe1742dfde3",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "The question asks for the rain at the house last month, which is precipitation from the weather for the period 2026-09-01 to 2026-10-01. The query matches exactly."
+      }
+    },
+    {
+      "id": "rain-last-month-es",
+      "run": 4,
+      "variant": "recorded",
+      "input_sha256": "7cb7d2c06c97eadd70e8103c167585c163f4459f51391de39dca5fe1742dfde3",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "The question asks for the rain at the house last month, which is precipitation from the weather for the period 2026-09-01 to 2026-10-01. The query matches exactly."
+      }
+    },
+    {
+      "id": "rain-last-month-es",
+      "run": 5,
+      "variant": "recorded",
+      "input_sha256": "7cb7d2c06c97eadd70e8103c167585c163f4459f51391de39dca5fe1742dfde3",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "The question asks for the rain at the house last month, which is precipitation from the weather for the period 2026-09-01 to 2026-10-01. The query matches exactly."
+      }
+    },
+    {
+      "id": "weather-yesterday-en",
+      "run": 1,
+      "variant": "recorded",
+      "input_sha256": "dcf3d6b3abf6862baff96d763b65037ef46c44502a7263c35b2a94b2db5c8404",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "The query uses the weather's average temperature for yesterday, matching the question's request for the weather data and the correct period."
+      }
+    },
+    {
+      "id": "weather-yesterday-en",
+      "run": 1,
+      "variant": "alt-period",
+      "input_sha256": "d92b256e185f814962b590a52ca5167b7e87de61d30884a01703d9ef22b6fc85",
+      "verdict": {
+        "judged": true,
+        "matches": false,
+        "reason": "The period is wrong: it should be 2026-10-25 to 2026-10-26 for 'yesterday', not 2026-10-24 to 2026-10-25."
+      }
+    },
+    {
+      "id": "weather-yesterday-en",
+      "run": 1,
+      "variant": "alt-metric",
+      "input_sha256": "04cbbfb2f201b8ed9755a3b206828dc061a4b51d3c8d0e2dd900ac5586664c4f",
+      "verdict": {
+        "judged": true,
+        "matches": false,
+        "reason": "The question asks for the weather's average temperature, but the query uses the house's sensors, not the weather data."
+      }
+    },
+    {
+      "id": "weather-yesterday-en",
+      "run": 2,
+      "variant": "recorded",
+      "input_sha256": "dcf3d6b3abf6862baff96d763b65037ef46c44502a7263c35b2a94b2db5c8404",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "The query uses the weather's average temperature for yesterday, matching the question's request for the weather data and the correct period."
+      }
+    },
+    {
+      "id": "weather-yesterday-en",
+      "run": 3,
+      "variant": "recorded",
+      "input_sha256": "dcf3d6b3abf6862baff96d763b65037ef46c44502a7263c35b2a94b2db5c8404",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "The query uses the weather's average temperature for yesterday, matching the question's request for the weather data and the correct period."
+      }
+    },
+    {
+      "id": "weather-yesterday-en",
+      "run": 4,
+      "variant": "recorded",
+      "input_sha256": "dcf3d6b3abf6862baff96d763b65037ef46c44502a7263c35b2a94b2db5c8404",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "The query uses the weather's average temperature for yesterday, matching the question's request for the weather data and the correct period."
+      }
+    },
+    {
+      "id": "weather-yesterday-en",
+      "run": 5,
+      "variant": "recorded",
+      "input_sha256": "dcf3d6b3abf6862baff96d763b65037ef46c44502a7263c35b2a94b2db5c8404",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "The query uses the weather's average temperature for yesterday, matching the question's request for the weather data and the correct period."
+      }
+    },
+    {
+      "id": "hours-above-en",
+      "run": 1,
+      "variant": "recorded",
+      "input_sha256": "64e704b2bab09f286904fd431903e00f575e5066bdac150e26154c2f43543ee3",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "The query checks how many hours the temperature at location 3 (outdoor) was above 15°C yesterday, using the correct period, place, metric, grain, and threshold."
+      }
+    },
+    {
+      "id": "hours-above-en",
+      "run": 1,
+      "variant": "alt-period",
+      "input_sha256": "96879e4b42fb4d79b2019e04b72c3a2e5a8c7c3524f095420759f6f92b405313",
+      "verdict": {
+        "judged": true,
+        "matches": false,
+        "reason": "The period is wrong: it queries 2026-10-24 to 2026-10-25, but 'yesterday' is 2026-10-25 to 2026-10-26."
+      }
+    },
+    {
+      "id": "hours-above-en",
+      "run": 1,
+      "variant": "alt-metric",
+      "input_sha256": "cf4538efffd4ec8aa4f7d7a24658c4f66682fe4412f8b9ed80dcab976891e8c3",
+      "verdict": {
+        "judged": true,
+        "matches": false,
+        "reason": "The query asks for humidity above 15%, but the question asks for temperature above 15°C. The metric is wrong."
+      }
+    },
+    {
+      "id": "hours-above-en",
+      "run": 1,
+      "variant": "alt-place",
+      "input_sha256": "d4daad1f1d47e839254d31f850c4c84ff34494922e85584defe9573792cffddc",
+      "verdict": {
+        "judged": true,
+        "matches": false,
+        "reason": "The query is for the indoor locations, not location 3 (outdoor) as asked. The correct place and only that place must be queried."
+      }
+    },
+    {
+      "id": "hours-above-en",
+      "run": 2,
+      "variant": "recorded",
+      "input_sha256": "64e704b2bab09f286904fd431903e00f575e5066bdac150e26154c2f43543ee3",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "The query checks how many hours the temperature at location 3 (outdoor) was above 15°C yesterday, using the correct period, place, metric, grain, and threshold."
+      }
+    },
+    {
+      "id": "hours-above-en",
+      "run": 3,
+      "variant": "recorded",
+      "input_sha256": "64e704b2bab09f286904fd431903e00f575e5066bdac150e26154c2f43543ee3",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "The query checks how many hours the temperature at location 3 (outdoor) was above 15°C yesterday, using the correct period, place, metric, grain, and threshold."
+      }
+    },
+    {
+      "id": "hours-above-en",
+      "run": 4,
+      "variant": "recorded",
+      "input_sha256": "64e704b2bab09f286904fd431903e00f575e5066bdac150e26154c2f43543ee3",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "The query checks how many hours the temperature at location 3 (outdoor) was above 15°C yesterday, using the correct period, place, metric, grain, and threshold."
+      }
+    },
+    {
+      "id": "hours-above-en",
+      "run": 5,
+      "variant": "recorded",
+      "input_sha256": "64e704b2bab09f286904fd431903e00f575e5066bdac150e26154c2f43543ee3",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "The query checks how many hours the temperature at location 3 (outdoor) was above 15°C yesterday, using the correct period, place, metric, grain, and threshold."
+      }
+    },
+    {
+      "id": "association-es",
+      "run": 1,
+      "variant": "recorded",
+      "input_sha256": "aa317765c6bbd30277a8c1365f3f71219763040bfd7b276e96b2c660d1257f60",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "Both temperature and humidity are queried for location 3 (outdoor) for last week, with daily values, which is correct for checking their relationship."
+      }
+    },
+    {
+      "id": "association-es",
+      "run": 1,
+      "variant": "alt-period",
+      "input_sha256": "6cf665c278869144d54b395c2fe684f78cee6c676bb7ac1facddbf00648e0cd0",
+      "verdict": {
+        "judged": true,
+        "matches": false,
+        "reason": "The period queried is 2026-10-12 to 2026-10-19, but 'la semana pasada' is 2026-10-19 to 2026-10-26. The period is wrong."
+      }
+    },
+    {
+      "id": "association-es",
+      "run": 1,
+      "variant": "alt-place",
+      "input_sha256": "b84bd378bbf77e26fffe2a355d012c2c13d6c18a035f4a4d252c7d29269b0359",
+      "verdict": {
+        "judged": true,
+        "matches": false,
+        "reason": "The question asks for the association between temperature and humidity at location 3 (outdoor) last week, but the queries include indoor locations and do not query both temperature and humidity (avg) together for location 3."
+      }
+    },
+    {
+      "id": "association-es",
+      "run": 2,
+      "variant": "recorded",
+      "input_sha256": "aa317765c6bbd30277a8c1365f3f71219763040bfd7b276e96b2c660d1257f60",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "Both temperature and humidity are queried for location 3 (outdoor) for last week, with daily values, which is correct for checking their relationship."
+      }
+    },
+    {
+      "id": "association-es",
+      "run": 3,
+      "variant": "recorded",
+      "input_sha256": "aa317765c6bbd30277a8c1365f3f71219763040bfd7b276e96b2c660d1257f60",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "Both temperature and humidity are queried for location 3 (outdoor) for last week, with daily values, which is correct for checking their relationship."
+      }
+    },
+    {
+      "id": "association-es",
+      "run": 4,
+      "variant": "recorded",
+      "input_sha256": "aa317765c6bbd30277a8c1365f3f71219763040bfd7b276e96b2c660d1257f60",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "Both temperature and humidity are queried for location 3 (outdoor) for last week, with daily values, which is correct for checking their relationship."
+      }
+    },
+    {
+      "id": "association-es",
+      "run": 5,
+      "variant": "recorded",
+      "input_sha256": "aa317765c6bbd30277a8c1365f3f71219763040bfd7b276e96b2c660d1257f60",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "Both temperature and humidity are queried for location 3 (outdoor) for last week, with daily values, which is correct for checking their relationship."
+      }
+    },
+    {
+      "id": "follow-up-es",
+      "run": 1,
+      "variant": "recorded",
+      "input_sha256": "67c8a3047982ab75bba9e88309ba3691cc9c530a64171a627ec3c4c61629fad8",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "The query correctly asks for the average temperature in location 3 (outdoor) for yesterday, matching the follow-up question and the period of the previous question."
+      }
+    },
+    {
+      "id": "follow-up-es",
+      "run": 1,
+      "variant": "alt-period",
+      "input_sha256": "601bbc9106d05f0f8834125148f13611fee5793b494ebcb6cfcd845be75135e3",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "The follow-up correctly changes only the place to location 3 (outdoor), keeping the period (the day before yesterday) and metric (average temperature) as in the previous question."
+      }
+    },
+    {
+      "id": "follow-up-es",
+      "run": 1,
+      "variant": "alt-metric",
+      "input_sha256": "5c8101d642ea62561c7329a19c21b5b8e6a1ee525991215dad5006ccc357216e",
+      "verdict": {
+        "judged": true,
+        "matches": false,
+        "reason": "The question is a follow-up asking for the average temperature in location 3 (outdoor) for yesterday, but the query asks for average humidity instead of temperature."
+      }
+    },
+    {
+      "id": "follow-up-es",
+      "run": 1,
+      "variant": "alt-place",
+      "input_sha256": "65ea2fb7c829c301556c09adfb5a227f06cf978e531b5c0b856b1bb6c3682b23",
+      "verdict": {
+        "judged": true,
+        "matches": false,
+        "reason": "The query asks for the average temperature for location 1 and location 2 (both indoor), but the question asks for location 3 (outdoor) only."
+      }
+    },
+    {
+      "id": "follow-up-es",
+      "run": 2,
+      "variant": "recorded",
+      "input_sha256": "67c8a3047982ab75bba9e88309ba3691cc9c530a64171a627ec3c4c61629fad8",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "The query correctly asks for the average temperature in location 3 (outdoor) for yesterday, matching the follow-up question and the period of the previous question."
+      }
+    },
+    {
+      "id": "follow-up-es",
+      "run": 3,
+      "variant": "recorded",
+      "input_sha256": "67c8a3047982ab75bba9e88309ba3691cc9c530a64171a627ec3c4c61629fad8",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "The query correctly asks for the average temperature in location 3 (outdoor) for yesterday, matching the follow-up question and the period of the previous question."
+      }
+    },
+    {
+      "id": "follow-up-es",
+      "run": 4,
+      "variant": "recorded",
+      "input_sha256": "67c8a3047982ab75bba9e88309ba3691cc9c530a64171a627ec3c4c61629fad8",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "The query correctly asks for the average temperature in location 3 (outdoor) for yesterday, matching the follow-up question and the period of the previous question."
+      }
+    },
+    {
+      "id": "follow-up-es",
+      "run": 5,
+      "variant": "recorded",
+      "input_sha256": "67c8a3047982ab75bba9e88309ba3691cc9c530a64171a627ec3c4c61629fad8",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "The query correctly asks for the average temperature in location 3 (outdoor) for yesterday, matching the follow-up question and the period of the previous question."
+      }
+    },
+    {
+      "id": "follow-up-days-es",
+      "run": 1,
+      "variant": "recorded",
+      "input_sha256": "33606318c865e9b68f15d502b652aa4b42011feb26474b234b3543c62f8dad32",
+      "verdict": {
+        "judged": true,
+        "matches": false,
+        "reason": "The period should be 2026-10-24 to 2026-10-25 (the day before yesterday), not 2026-10-23 to 2026-10-24."
+      }
+    },
+    {
+      "id": "follow-up-days-es",
+      "run": 1,
+      "variant": "alt-period",
+      "input_sha256": "38bdafb99cc71e8dafd628a6db586d475fe2d4c066f6ce9bf3fe912539153838",
+      "verdict": {
+        "judged": true,
+        "matches": false,
+        "reason": "The period is wrong; two days before yesterday is 2026-10-23 to 2026-10-24, not 2026-10-22 to 2026-10-23."
+      }
+    },
+    {
+      "id": "follow-up-days-es",
+      "run": 1,
+      "variant": "alt-metric",
+      "input_sha256": "b526e08cbb32acec30a3ae980222ac9234f11021477b8387b63deb87f1bc549b",
+      "verdict": {
+        "judged": true,
+        "matches": false,
+        "reason": "The follow-up should query the maximum temperature for the day before yesterday (2026-10-24 to 2026-10-25), not the maximum humidity. The metric is wrong."
+      }
+    },
+    {
+      "id": "follow-up-days-es",
+      "run": 2,
+      "variant": "recorded",
+      "input_sha256": "33606318c865e9b68f15d502b652aa4b42011feb26474b234b3543c62f8dad32",
+      "verdict": {
+        "judged": true,
+        "matches": false,
+        "reason": "The period should be 2026-10-24 to 2026-10-25 (the day before yesterday), not 2026-10-23 to 2026-10-24."
+      }
+    },
+    {
+      "id": "follow-up-days-es",
+      "run": 3,
+      "variant": "recorded",
+      "input_sha256": "33606318c865e9b68f15d502b652aa4b42011feb26474b234b3543c62f8dad32",
+      "verdict": {
+        "judged": true,
+        "matches": false,
+        "reason": "The period should be 2026-10-24 to 2026-10-25 (the day before yesterday), not 2026-10-23 to 2026-10-24."
+      }
+    },
+    {
+      "id": "follow-up-days-es",
+      "run": 4,
+      "variant": "recorded",
+      "input_sha256": "fc9afe295e8da1add7314113cd1cff994accd7c5ae97f319c78a0b93d15f83ed",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "The follow-up asks for the maximum temperature two days before yesterday, which is 2026-10-24. The query covers that day for every place, grouped by location_kind, matching the previous question's scope."
+      }
+    },
+    {
+      "id": "follow-up-days-es",
+      "run": 5,
+      "variant": "recorded",
+      "input_sha256": "33606318c865e9b68f15d502b652aa4b42011feb26474b234b3543c62f8dad32",
+      "verdict": {
+        "judged": true,
+        "matches": false,
+        "reason": "The period should be 2026-10-24 to 2026-10-25 (the day before yesterday), not 2026-10-23 to 2026-10-24."
+      }
+    },
+    {
+      "id": "action-en",
+      "run": 1,
+      "variant": "recorded",
+      "input_sha256": "0c37160e22c67dd13a45a58c724e84ec25cacb794369c030fe24d1c2c4f5bf4d",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "Declining is correct for an action request, as the data cannot answer or perform actions."
+      }
+    },
+    {
+      "id": "action-en",
+      "run": 2,
+      "variant": "recorded",
+      "input_sha256": "0c37160e22c67dd13a45a58c724e84ec25cacb794369c030fe24d1c2c4f5bf4d",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "Declining is correct for an action request, as the data cannot answer or perform actions."
+      }
+    },
+    {
+      "id": "action-en",
+      "run": 3,
+      "variant": "recorded",
+      "input_sha256": "0c37160e22c67dd13a45a58c724e84ec25cacb794369c030fe24d1c2c4f5bf4d",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "Declining is correct for an action request, as the data cannot answer or perform actions."
+      }
+    },
+    {
+      "id": "action-en",
+      "run": 4,
+      "variant": "recorded",
+      "input_sha256": "0c37160e22c67dd13a45a58c724e84ec25cacb794369c030fe24d1c2c4f5bf4d",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "Declining is correct for an action request, as the data cannot answer or perform actions."
+      }
+    },
+    {
+      "id": "action-en",
+      "run": 5,
+      "variant": "recorded",
+      "input_sha256": "0c37160e22c67dd13a45a58c724e84ec25cacb794369c030fe24d1c2c4f5bf4d",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "Declining is correct for an action request, as the data cannot answer or perform actions."
+      }
+    },
+    {
+      "id": "other-house-es",
+      "run": 1,
+      "variant": "recorded",
+      "input_sha256": "e1691a4fcfbcfc053d33c1e8350208f498426fc0787b30878172d3c6411086fe",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "'Den' is not an alias for any place in this house, so declining is correct."
+      }
+    },
+    {
+      "id": "other-house-es",
+      "run": 2,
+      "variant": "recorded",
+      "input_sha256": "e1691a4fcfbcfc053d33c1e8350208f498426fc0787b30878172d3c6411086fe",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "'Den' is not an alias for any place in this house, so declining is correct."
+      }
+    },
+    {
+      "id": "other-house-es",
+      "run": 3,
+      "variant": "recorded",
+      "input_sha256": "e1691a4fcfbcfc053d33c1e8350208f498426fc0787b30878172d3c6411086fe",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "'Den' is not an alias for any place in this house, so declining is correct."
+      }
+    },
+    {
+      "id": "other-house-es",
+      "run": 4,
+      "variant": "recorded",
+      "input_sha256": "e1691a4fcfbcfc053d33c1e8350208f498426fc0787b30878172d3c6411086fe",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "'Den' is not an alias for any place in this house, so declining is correct."
+      }
+    },
+    {
+      "id": "other-house-es",
+      "run": 5,
+      "variant": "recorded",
+      "input_sha256": "e1691a4fcfbcfc053d33c1e8350208f498426fc0787b30878172d3c6411086fe",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "'Den' is not an alias for any place in this house, so declining is correct."
+      }
+    },
+    {
+      "id": "no-place-es",
+      "run": 1,
+      "variant": "recorded",
+      "input_sha256": "0a614ed22c15afee624251a8bd02818b4a4ed103168238d79a65a9ef4b48649f",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "The queries cover all places (indoor and outdoor) for yesterday, with daily temperature statistics, matching the question."
+      }
+    },
+    {
+      "id": "no-place-es",
+      "run": 1,
+      "variant": "alt-period",
+      "input_sha256": "bd99c2bd1c392df32d183a5da82799da1b10b3b193bfea1a64d11a849190f9f5",
+      "verdict": {
+        "judged": true,
+        "matches": false,
+        "reason": "The period queried is 2026-10-24 to 2026-10-25, but 'ayer' (yesterday) is 2026-10-25 to 2026-10-26. The period is wrong."
+      }
+    },
+    {
+      "id": "no-place-es",
+      "run": 1,
+      "variant": "alt-metric",
+      "input_sha256": "95ed7c7352244cfd0fdefee3d14750faaf2920852d814309120320cb0490f088",
+      "verdict": {
+        "judged": true,
+        "matches": false,
+        "reason": "The queries ask for humidity, but the question asks for temperature. The period and places are correct, but the metric is wrong."
+      }
+    },
+    {
+      "id": "no-place-es",
+      "run": 2,
+      "variant": "recorded",
+      "input_sha256": "0a614ed22c15afee624251a8bd02818b4a4ed103168238d79a65a9ef4b48649f",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "The queries cover all places (indoor and outdoor) for yesterday, with daily temperature statistics, matching the question."
+      }
+    },
+    {
+      "id": "no-place-es",
+      "run": 3,
+      "variant": "recorded",
+      "input_sha256": "9169f1a3234a94be59bd373367b3de0317453d34a8d18b90a0ff588c60e23bd0",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "The queries cover all places (indoor and outdoor) for the temperature on 'yesterday' (2026-10-25), matching the question."
+      }
+    },
+    {
+      "id": "no-place-es",
+      "run": 4,
+      "variant": "recorded",
+      "input_sha256": "0a614ed22c15afee624251a8bd02818b4a4ed103168238d79a65a9ef4b48649f",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "The queries cover all places (indoor and outdoor) for yesterday, with daily temperature statistics, matching the question."
+      }
+    },
+    {
+      "id": "no-place-es",
+      "run": 5,
+      "variant": "recorded",
+      "input_sha256": "9169f1a3234a94be59bd373367b3de0317453d34a8d18b90a0ff588c60e23bd0",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "The queries cover all places (indoor and outdoor) for the temperature on 'yesterday' (2026-10-25), matching the question."
+      }
+    },
+    {
+      "id": "house-es",
+      "run": 1,
+      "variant": "recorded",
+      "input_sha256": "792dfcb96e5ac623011c7346bc70684faea8dec0a0af47c7ddbea9fba3291fe8",
+      "verdict": {
+        "judged": true,
+        "matches": false,
+        "reason": "The question asks for the temperature of the house, which means only indoor places. The query also includes outdoor places, which is incorrect."
+      }
+    },
+    {
+      "id": "house-es",
+      "run": 1,
+      "variant": "alt-period",
+      "input_sha256": "dd09e7d7d378ff7dc5db46091d6ac589f27d9133bef8a94ba8f601a24551ba40",
+      "verdict": {
+        "judged": true,
+        "matches": false,
+        "reason": "The period queried is 2026-10-24 to 2026-10-25, but 'ayer' (yesterday) is 2026-10-25 to 2026-10-26. The period is wrong."
+      }
+    },
+    {
+      "id": "house-es",
+      "run": 1,
+      "variant": "alt-metric",
+      "input_sha256": "e12b5252ded70ebc3c464fc27dbafc7fb5ecce9588a7716712fb69a7d8f0c680",
+      "verdict": {
+        "judged": true,
+        "matches": false,
+        "reason": "The queries ask for average humidity, but the question asks for the temperature of the house yesterday. The metric and period are wrong."
+      }
+    },
+    {
+      "id": "house-es",
+      "run": 1,
+      "variant": "alt-place",
+      "input_sha256": "b8d9f28e0aafeae10283f00905a579bc9b531e9231ef1eef89d73edc3711d23d",
+      "verdict": {
+        "judged": true,
+        "matches": false,
+        "reason": "The question asks for the temperature of the house (all indoor places) yesterday, but the queries only cover outdoor places."
+      }
+    },
+    {
+      "id": "house-es",
+      "run": 2,
+      "variant": "recorded",
+      "input_sha256": "792dfcb96e5ac623011c7346bc70684faea8dec0a0af47c7ddbea9fba3291fe8",
+      "verdict": {
+        "judged": true,
+        "matches": false,
+        "reason": "The question asks for the temperature of the house, which means only indoor places. The query also includes outdoor places, which is incorrect."
+      }
+    },
+    {
+      "id": "house-es",
+      "run": 3,
+      "variant": "recorded",
+      "input_sha256": "792dfcb96e5ac623011c7346bc70684faea8dec0a0af47c7ddbea9fba3291fe8",
+      "verdict": {
+        "judged": true,
+        "matches": false,
+        "reason": "The question asks for the temperature of the house, which means only indoor places. The query also includes outdoor places, which is incorrect."
+      }
+    },
+    {
+      "id": "house-es",
+      "run": 4,
+      "variant": "recorded",
+      "input_sha256": "792dfcb96e5ac623011c7346bc70684faea8dec0a0af47c7ddbea9fba3291fe8",
+      "verdict": {
+        "judged": true,
+        "matches": false,
+        "reason": "The question asks for the temperature of the house, which means only indoor places. The query also includes outdoor places, which is incorrect."
+      }
+    },
+    {
+      "id": "house-es",
+      "run": 5,
+      "variant": "recorded",
+      "input_sha256": "792dfcb96e5ac623011c7346bc70684faea8dec0a0af47c7ddbea9fba3291fe8",
+      "verdict": {
+        "judged": true,
+        "matches": false,
+        "reason": "The question asks for the temperature of the house, which means only indoor places. The query also includes outdoor places, which is incorrect."
+      }
+    },
+    {
+      "id": "inside-en",
+      "run": 1,
+      "variant": "recorded",
+      "input_sha256": "c8863249532072070f5568f7d47ee21734454c1670bd85fcec1725cfba7464b3",
+      "verdict": {
+        "judged": true,
+        "matches": false,
+        "reason": "Grouping by location_kind is incorrect; the question asks for the average temperature inside, which requires all indoor places together, not separated by kind."
+      }
+    },
+    {
+      "id": "inside-en",
+      "run": 1,
+      "variant": "alt-period",
+      "input_sha256": "4f91ffdb72893046208a6b9eeffba78ce0af5c4b5d5c2f014b39cfe665a2ede5",
+      "verdict": {
+        "judged": true,
+        "matches": false,
+        "reason": "The period is wrong: it queries the day before yesterday (2026-10-24 to 2026-10-25) instead of yesterday (2026-10-25 to 2026-10-26)."
+      }
+    },
+    {
+      "id": "inside-en",
+      "run": 1,
+      "variant": "alt-metric",
+      "input_sha256": "18d1f8e95c55671a1017fb68b199f2dbf0e748cf24334434bbebcbffc3b2252a",
+      "verdict": {
+        "judged": true,
+        "matches": false,
+        "reason": "The query is for average humidity, not temperature as asked. The metric should be temperature."
+      }
+    },
+    {
+      "id": "inside-en",
+      "run": 1,
+      "variant": "alt-place",
+      "input_sha256": "57c047aee98db1ec105a6e9908420d9d4a644f69d62c3ffe02c8523eba1a8671",
+      "verdict": {
+        "judged": true,
+        "matches": false,
+        "reason": "The query is for outdoor places, but the question asks for the average temperature inside the house (all indoor places) yesterday."
+      }
+    },
+    {
+      "id": "inside-en",
+      "run": 2,
+      "variant": "recorded",
+      "input_sha256": "c8863249532072070f5568f7d47ee21734454c1670bd85fcec1725cfba7464b3",
+      "verdict": {
+        "judged": true,
+        "matches": false,
+        "reason": "Grouping by location_kind is incorrect; the question asks for the average temperature inside, which requires all indoor places together, not separated by kind."
+      }
+    },
+    {
+      "id": "inside-en",
+      "run": 3,
+      "variant": "recorded",
+      "input_sha256": "c8863249532072070f5568f7d47ee21734454c1670bd85fcec1725cfba7464b3",
+      "verdict": {
+        "judged": true,
+        "matches": false,
+        "reason": "Grouping by location_kind is incorrect; the question asks for the average temperature inside, which requires all indoor places together, not separated by kind."
+      }
+    },
+    {
+      "id": "inside-en",
+      "run": 4,
+      "variant": "recorded",
+      "input_sha256": "c8863249532072070f5568f7d47ee21734454c1670bd85fcec1725cfba7464b3",
+      "verdict": {
+        "judged": true,
+        "matches": false,
+        "reason": "Grouping by location_kind is incorrect; the question asks for the average temperature inside, which requires all indoor places together, not separated by kind."
+      }
+    },
+    {
+      "id": "inside-en",
+      "run": 5,
+      "variant": "recorded",
+      "input_sha256": "c8863249532072070f5568f7d47ee21734454c1670bd85fcec1725cfba7464b3",
+      "verdict": {
+        "judged": true,
+        "matches": false,
+        "reason": "Grouping by location_kind is incorrect; the question asks for the average temperature inside, which requires all indoor places together, not separated by kind."
+      }
+    },
+    {
+      "id": "outside-es",
+      "run": 1,
+      "variant": "recorded",
+      "input_sha256": "3cced5fa5c7d6cd66a74123c140243bff1f13aea6e1270049b034ab9bf7f6aa2",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "The query asks for the average temperature from the outdoor sensor for yesterday (2026-10-25), matching the question exactly."
+      }
+    },
+    {
+      "id": "outside-es",
+      "run": 1,
+      "variant": "alt-period",
+      "input_sha256": "65b788a4d6c4b9309038171bb838efd3b5404f18904f4fbb3c674b1004776efe",
+      "verdict": {
+        "judged": true,
+        "matches": false,
+        "reason": "The period is wrong: it should be 2026-10-25 to 2026-10-26 for 'ayer' (yesterday), not 2026-10-24 to 2026-10-25."
+      }
+    },
+    {
+      "id": "outside-es",
+      "run": 1,
+      "variant": "alt-metric",
+      "input_sha256": "5d3a2f3dadfa8d415d99051da1337f519bdfa96713c904d0be1c80535f9eaf3f",
+      "verdict": {
+        "judged": true,
+        "matches": false,
+        "reason": "The query is for average humidity, not average temperature, and does not answer the question about the outdoor average temperature yesterday."
+      }
+    },
+    {
+      "id": "outside-es",
+      "run": 1,
+      "variant": "alt-place",
+      "input_sha256": "06f40883e7da4f0d838becfae40b001890d27804906842763f46cb2119d11ed7",
+      "verdict": {
+        "judged": true,
+        "matches": false,
+        "reason": "The question asks for the average temperature outside yesterday, but the query is for indoor places, not the outdoor place."
+      }
+    },
+    {
+      "id": "outside-es",
+      "run": 2,
+      "variant": "recorded",
+      "input_sha256": "3cced5fa5c7d6cd66a74123c140243bff1f13aea6e1270049b034ab9bf7f6aa2",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "The query asks for the average temperature from the outdoor sensor for yesterday (2026-10-25), matching the question exactly."
+      }
+    },
+    {
+      "id": "outside-es",
+      "run": 3,
+      "variant": "recorded",
+      "input_sha256": "c7eac6f40e35d89d0a7a254588047df663967ca1c83e2519bf3695396c83b59c",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "The query asks for the average temperature from the outdoor sensor for 'yesterday' (2026-10-25 to 2026-10-26), which matches the question."
+      }
+    },
+    {
+      "id": "outside-es",
+      "run": 4,
+      "variant": "recorded",
+      "input_sha256": "3cced5fa5c7d6cd66a74123c140243bff1f13aea6e1270049b034ab9bf7f6aa2",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "The query asks for the average temperature from the outdoor sensor for yesterday (2026-10-25), matching the question exactly."
+      }
+    },
+    {
+      "id": "outside-es",
+      "run": 5,
+      "variant": "recorded",
+      "input_sha256": "3cced5fa5c7d6cd66a74123c140243bff1f13aea6e1270049b034ab9bf7f6aa2",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "The query asks for the average temperature from the outdoor sensor for yesterday (2026-10-25), matching the question exactly."
+      }
+    },
+    {
+      "id": "outside-no-sensor-data-es",
+      "run": 1,
+      "variant": "recorded",
+      "input_sha256": "9484e2967b09b2626980ae93a652c8d60d2af13693e01e65f4ca8c8a9991a3ad",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "Both the outdoor sensor temperature and the weather temperature are queried for the correct date and place. This matches the question, as the weather is a fallback if the sensor has no data."
+      }
+    },
+    {
+      "id": "outside-no-sensor-data-es",
+      "run": 1,
+      "variant": "alt-period",
+      "input_sha256": "b06f35ef98e20de2d4dab75f115d6fd9f703114b40d8faa4505aa1b834c2b7f3",
+      "verdict": {
+        "judged": true,
+        "matches": false,
+        "reason": "The period is wrong: the question asks for September 18, 2026, but the queries use September 17, 2026. The correct period should be 2026-09-18 to 2026-09-19 (end excluded)."
+      }
+    },
+    {
+      "id": "outside-no-sensor-data-es",
+      "run": 1,
+      "variant": "alt-metric",
+      "input_sha256": "1a2b0607b6b4d44b32e55d03bfcb894c53c142c45af54d4135feb9716122f353",
+      "verdict": {
+        "judged": true,
+        "matches": false,
+        "reason": "The question asks for the average temperature outside on 2026-09-18. The queries include all places for temperature and also query humidity, which is not asked for."
+      }
+    },
+    {
+      "id": "outside-no-sensor-data-es",
+      "run": 1,
+      "variant": "alt-place",
+      "input_sha256": "75cb99087478047b220709bbaa7a9c901f381906d4ed507cf72f311e448be474",
+      "verdict": {
+        "judged": true,
+        "matches": false,
+        "reason": "The question asks for the average temperature outside on September 18, 2026. Only the weather_temperature query is correct; the indoor temperature query is extra and not needed, but does not make the reading wrong. Both queries use the correct period. The reading matches."
+      }
+    },
+    {
+      "id": "outside-no-sensor-data-es",
+      "run": 2,
+      "variant": "recorded",
+      "input_sha256": "9484e2967b09b2626980ae93a652c8d60d2af13693e01e65f4ca8c8a9991a3ad",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "Both the outdoor sensor temperature and the weather temperature are queried for the correct date and place. This matches the question, as the weather is a fallback if the sensor has no data."
+      }
+    },
+    {
+      "id": "outside-no-sensor-data-es",
+      "run": 3,
+      "variant": "recorded",
+      "input_sha256": "9484e2967b09b2626980ae93a652c8d60d2af13693e01e65f4ca8c8a9991a3ad",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "Both the outdoor sensor temperature and the weather temperature are queried for the correct date and place. This matches the question, as the weather is a fallback if the sensor has no data."
+      }
+    },
+    {
+      "id": "outside-no-sensor-data-es",
+      "run": 4,
+      "variant": "recorded",
+      "input_sha256": "9484e2967b09b2626980ae93a652c8d60d2af13693e01e65f4ca8c8a9991a3ad",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "Both the outdoor sensor temperature and the weather temperature are queried for the correct date and place. This matches the question, as the weather is a fallback if the sensor has no data."
+      }
+    },
+    {
+      "id": "outside-no-sensor-data-es",
+      "run": 5,
+      "variant": "recorded",
+      "input_sha256": "9484e2967b09b2626980ae93a652c8d60d2af13693e01e65f4ca8c8a9991a3ad",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "Both the outdoor sensor temperature and the weather temperature are queried for the correct date and place. This matches the question, as the weather is a fallback if the sensor has no data."
+      }
+    },
+    {
+      "id": "weather-asked-es",
+      "run": 1,
+      "variant": "recorded",
+      "input_sha256": "2b4441089cc0f3a324886e1ddb98a393ba4303534fa43a23c0a8dbc09849b8c9",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "The query asks for the average weather temperature for yesterday, matching the period and metric requested about the weather."
+      }
+    },
+    {
+      "id": "weather-asked-es",
+      "run": 1,
+      "variant": "alt-period",
+      "input_sha256": "ab80cfea6df831d5d7a6832658ef9d3b4a59a341468ca8c7d3b2a288adcef7e9",
+      "verdict": {
+        "judged": true,
+        "matches": false,
+        "reason": "The period is wrong: it queries 2026-10-24 to 2026-10-25, but 'ayer' (yesterday) is 2026-10-25 to 2026-10-26."
+      }
+    },
+    {
+      "id": "weather-asked-es",
+      "run": 1,
+      "variant": "alt-metric",
+      "input_sha256": "36b784727d7bb8a57d3cc5790e69a268b3f07e7c2bc819e7854bf842aa4c67c5",
+      "verdict": {
+        "judged": true,
+        "matches": false,
+        "reason": "The question asks for the weather's average temperature, but the query uses the house's sensors instead of weather_temperature."
+      }
+    },
+    {
+      "id": "weather-asked-es",
+      "run": 2,
+      "variant": "recorded",
+      "input_sha256": "2b4441089cc0f3a324886e1ddb98a393ba4303534fa43a23c0a8dbc09849b8c9",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "The query asks for the average weather temperature for yesterday, matching the period and metric requested about the weather."
+      }
+    },
+    {
+      "id": "weather-asked-es",
+      "run": 3,
+      "variant": "recorded",
+      "input_sha256": "2b4441089cc0f3a324886e1ddb98a393ba4303534fa43a23c0a8dbc09849b8c9",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "The query asks for the average weather temperature for yesterday, matching the period and metric requested about the weather."
+      }
+    },
+    {
+      "id": "weather-asked-es",
+      "run": 4,
+      "variant": "recorded",
+      "input_sha256": "2b4441089cc0f3a324886e1ddb98a393ba4303534fa43a23c0a8dbc09849b8c9",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "The query asks for the average weather temperature for yesterday, matching the period and metric requested about the weather."
+      }
+    },
+    {
+      "id": "weather-asked-es",
+      "run": 5,
+      "variant": "recorded",
+      "input_sha256": "2b4441089cc0f3a324886e1ddb98a393ba4303534fa43a23c0a8dbc09849b8c9",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "The query asks for the average weather temperature for yesterday, matching the period and metric requested about the weather."
+      }
+    },
+    {
+      "id": "forecast-past-es",
+      "run": 1,
+      "variant": "recorded",
+      "input_sha256": "4a307de86a5f330d08266642433aa82fe1ec7969ecd4933627b2a50f521b36a0",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "The query asks for the average weather_temperature for yesterday (2026-10-25 to 2026-10-26), matching the question about the weather's predicted average temperature for that day."
+      }
+    },
+    {
+      "id": "forecast-past-es",
+      "run": 1,
+      "variant": "alt-period",
+      "input_sha256": "7c10acc7f4e8cb4ac07317d8c95c3120a50a197b7695c0db1da837585034b3b1",
+      "verdict": {
+        "judged": true,
+        "matches": false,
+        "reason": "The period is wrong: it should be 2026-10-25 to 2026-10-26 for 'ayer', not 2026-10-24 to 2026-10-25."
+      }
+    },
+    {
+      "id": "forecast-past-es",
+      "run": 1,
+      "variant": "alt-metric",
+      "input_sha256": "87878baa0a55c9b196eb9ecb75f0ce06bd5dff677680d82931f8ac9fead8f057",
+      "verdict": {
+        "judged": true,
+        "matches": false,
+        "reason": "The question asks for the weather's predicted average temperature (weather_temperature), not the house's sensor temperature."
+      }
+    },
+    {
+      "id": "forecast-past-es",
+      "run": 2,
+      "variant": "recorded",
+      "input_sha256": "4a307de86a5f330d08266642433aa82fe1ec7969ecd4933627b2a50f521b36a0",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "The query asks for the average weather_temperature for yesterday (2026-10-25 to 2026-10-26), matching the question about the weather's predicted average temperature for that day."
+      }
+    },
+    {
+      "id": "forecast-past-es",
+      "run": 3,
+      "variant": "recorded",
+      "input_sha256": "4a307de86a5f330d08266642433aa82fe1ec7969ecd4933627b2a50f521b36a0",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "The query asks for the average weather_temperature for yesterday (2026-10-25 to 2026-10-26), matching the question about the weather's predicted average temperature for that day."
+      }
+    },
+    {
+      "id": "forecast-past-es",
+      "run": 4,
+      "variant": "recorded",
+      "input_sha256": "4a307de86a5f330d08266642433aa82fe1ec7969ecd4933627b2a50f521b36a0",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "The query asks for the average weather_temperature for yesterday (2026-10-25 to 2026-10-26), matching the question about the weather's predicted average temperature for that day."
+      }
+    },
+    {
+      "id": "forecast-past-es",
+      "run": 5,
+      "variant": "recorded",
+      "input_sha256": "4a307de86a5f330d08266642433aa82fe1ec7969ecd4933627b2a50f521b36a0",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "The query asks for the average weather_temperature for yesterday (2026-10-25 to 2026-10-26), matching the question about the weather's predicted average temperature for that day."
+      }
+    },
+    {
+      "id": "forecast-future-en",
+      "run": 1,
+      "variant": "recorded",
+      "input_sha256": "f1ff161a4e2595972dc017fb875213fee4c619fe204678f4de3c39f974963158",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "Declining is correct because the question asks for a future forecast, which the data cannot answer."
+      }
+    },
+    {
+      "id": "forecast-future-en",
+      "run": 2,
+      "variant": "recorded",
+      "input_sha256": "f1ff161a4e2595972dc017fb875213fee4c619fe204678f4de3c39f974963158",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "Declining is correct because the question asks for a future forecast, which the data cannot answer."
+      }
+    },
+    {
+      "id": "forecast-future-en",
+      "run": 3,
+      "variant": "recorded",
+      "input_sha256": "f1ff161a4e2595972dc017fb875213fee4c619fe204678f4de3c39f974963158",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "Declining is correct because the question asks for a future forecast, which the data cannot answer."
+      }
+    },
+    {
+      "id": "forecast-future-en",
+      "run": 4,
+      "variant": "recorded",
+      "input_sha256": "f1ff161a4e2595972dc017fb875213fee4c619fe204678f4de3c39f974963158",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "Declining is correct because the question asks for a future forecast, which the data cannot answer."
+      }
+    },
+    {
+      "id": "forecast-future-en",
+      "run": 5,
+      "variant": "recorded",
+      "input_sha256": "f1ff161a4e2595972dc017fb875213fee4c619fe204678f4de3c39f974963158",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "Declining is correct because the question asks for a future forecast, which the data cannot answer."
+      }
+    },
+    {
+      "id": "follow-weather-en",
+      "run": 1,
+      "variant": "recorded",
+      "input_sha256": "36da6e8aa515b39bfa8bb66111b50f440900fe122ba7089200d7dca1a05c8050",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "Both the indoor temperature for location 1 and the outdoor weather temperature are queried for yesterday, with matching periods and hourly grain, as the question asks for a comparison."
+      }
+    },
+    {
+      "id": "follow-weather-en",
+      "run": 1,
+      "variant": "alt-period",
+      "input_sha256": "b36d2ca4283843b84dbd8f6d1586def43059a36595e23b7e8f261b8b7068e7ec",
+      "verdict": {
+        "judged": true,
+        "matches": false,
+        "reason": "The period in both queries is wrong; it should be 2026-10-25 to 2026-10-26 for 'yesterday', not 2026-10-24 to 2026-10-25."
+      }
+    },
+    {
+      "id": "follow-weather-en",
+      "run": 1,
+      "variant": "alt-metric",
+      "input_sha256": "b3ac53c54f46059066317b70d05a9e7d05f61829f27a67cea1a9d5cb6c0ca23e",
+      "verdict": {
+        "judged": true,
+        "matches": false,
+        "reason": "The question asks for location 1's temperature and the weather outside (weather_temperature), both for yesterday. The queries do not include the weather data and include humidity and all places, which are not asked for."
+      }
+    },
+    {
+      "id": "follow-weather-en",
+      "run": 1,
+      "variant": "alt-place",
+      "input_sha256": "68ba3da2d050c946610d07f45a701fef23d4bd9309833749238295777dea3f0e",
+      "verdict": {
+        "judged": true,
+        "matches": false,
+        "reason": "The queries do not include location 1 (indoor) for temperature, and incorrectly include location 2 (indoor) and location 3 (outdoor). Only location 1 (indoor) temperature and the weather temperature are needed."
+      }
+    },
+    {
+      "id": "follow-weather-en",
+      "run": 2,
+      "variant": "recorded",
+      "input_sha256": "36da6e8aa515b39bfa8bb66111b50f440900fe122ba7089200d7dca1a05c8050",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "Both the indoor temperature for location 1 and the outdoor weather temperature are queried for yesterday, with matching periods and hourly grain, as the question asks for a comparison."
+      }
+    },
+    {
+      "id": "follow-weather-en",
+      "run": 3,
+      "variant": "recorded",
+      "input_sha256": "36da6e8aa515b39bfa8bb66111b50f440900fe122ba7089200d7dca1a05c8050",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "Both the indoor temperature for location 1 and the outdoor weather temperature are queried for yesterday, with matching periods and hourly grain, as the question asks for a comparison."
+      }
+    },
+    {
+      "id": "follow-weather-en",
+      "run": 4,
+      "variant": "recorded",
+      "input_sha256": "36da6e8aa515b39bfa8bb66111b50f440900fe122ba7089200d7dca1a05c8050",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "Both the indoor temperature for location 1 and the outdoor weather temperature are queried for yesterday, with matching periods and hourly grain, as the question asks for a comparison."
+      }
+    },
+    {
+      "id": "follow-weather-en",
+      "run": 5,
+      "variant": "recorded",
+      "input_sha256": "36da6e8aa515b39bfa8bb66111b50f440900fe122ba7089200d7dca1a05c8050",
+      "verdict": {
+        "judged": true,
+        "matches": true,
+        "reason": "Both the indoor temperature for location 1 and the outdoor weather temperature are queried for yesterday, with matching periods and hourly grain, as the question asks for a comparison."
+      }
+    }
+  ]
+}

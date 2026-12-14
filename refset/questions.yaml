@@ -1,0 +1,472 @@
+# Reference set of the chat, on the data of
+# fixtures.sql, asked as a member of house A ("Casa de campo").
+#
+# Per question:
+#   lang, question: what the user asks; before: earlier questions of the
+#     same conversation, asked first (follow-ups).
+#   status: accepted statuses (default: answered; rejected_figures counts as
+#     answered, because the user then gets the system's template, and is
+#     reported apart).
+#   queries: the expected interpretation; each must match one data block:
+#     metrics ("metric.aggregation", or "metric" for any aggregation; all
+#     present), locations (the filter by
+#     name; [] means no filter or all of them; absent: not checked),
+#     group_by (must include), period (local start and end dates as SQL
+#     expressions, end excluded), threshold.
+#   value: the "metric.aggregation" the expected rows give; expected: SQL
+#     returning rows (bucket text: a local date, or '' for the whole
+#     period; grp text: the location or device, or '' for every group;
+#     value float8), computed from the raw tables, never from dbt.
+#   cite: the answer text must contain every expected value, formatted;
+#     with one value per location or per device, each at its own one.
+#   rank: max or min — the question asks which location has the highest or
+#     lowest value; the text must name it first, with its value.
+#   count: the expected row is the number of hours above the threshold
+#     (checked on hourly rows, cited as "N hours").
+#   scored: interpretation — no results checked; reported apart and left out
+#     of the share of correct answers.
+#
+# Covered on purpose: absolute dates, a location name with
+# a number word, follow-ups, devices, weather, a threshold,
+# requests outside the data, and another house's location. Sensors
+# first, the house (indoor), outside with and without outdoor data (the
+# Jardín has no reading on 2026-09-18), no place, the weather asked for,
+# forecasts of the past and of the future, and the weather's source.
+
+- id: avg-yesterday-es
+  lang: es
+  question: ¿Cuál fue la temperatura media de cada ubicación ayer?
+  queries:
+    - metrics: [temperature.avg]
+      locations: []
+      group_by: [location]
+      period: [eval.today() - 1, eval.today()]
+  value: temperature.avg
+  expected: |
+    SELECT '' AS bucket, location AS grp, avg(temperature) AS value FROM eval.readings
+    WHERE house = 'Casa de campo' AND local_ts::date = eval.today() - 1 GROUP BY location
+  cite: true
+
+- id: avg-yesterday-en
+  lang: en
+  question: What was the average temperature in each location yesterday?
+  queries:
+    - metrics: [temperature.avg]
+      locations: []
+      group_by: [location]
+      period: [eval.today() - 1, eval.today()]
+  value: temperature.avg
+  expected: |
+    SELECT '' AS bucket, location AS grp, avg(temperature) AS value FROM eval.readings
+    WHERE house = 'Casa de campo' AND local_ts::date = eval.today() - 1 GROUP BY location
+  cite: true
+
+- id: latest-salon-es
+  lang: es
+  question: ¿Qué temperatura hace ahora en el Salón?
+  queries:
+    - metrics: [temperature.latest]
+      locations: [Salón]
+  value: temperature.latest
+  expected: |
+    SELECT '' AS bucket, location AS grp, temperature AS value FROM eval.readings
+    WHERE house = 'Casa de campo' AND location = 'Salón' ORDER BY measured_at DESC LIMIT 1
+  cite: true
+
+- id: latest-humidity-en
+  lang: en
+  question: What is the humidity in the Jardín right now?
+  queries:
+    - metrics: [humidity.latest]
+      locations: [Jardín]
+  value: humidity.latest
+  expected: |
+    SELECT '' AS bucket, location AS grp, humidity AS value FROM eval.readings
+    WHERE house = 'Casa de campo' AND location = 'Jardín' ORDER BY measured_at DESC LIMIT 1
+  cite: true
+
+- id: max-date-es
+  lang: es
+  question: ¿Cuál fue la temperatura máxima en el Jardín el 15 de septiembre de 2026?
+  queries:
+    - metrics: [temperature.max]
+      locations: [Jardín]
+      period: ["'2026-09-15'", "'2026-09-16'"]
+  value: temperature.max
+  expected: |
+    SELECT '' AS bucket, location AS grp, max(temperature) AS value FROM eval.readings
+    WHERE house = 'Casa de campo' AND location = 'Jardín' AND local_ts::date = '2026-09-15' GROUP BY location
+  cite: true
+
+- id: min-date-en
+  lang: en
+  question: What was the lowest temperature in the Salón on September 10, 2026?
+  queries:
+    - metrics: [temperature.min]
+      locations: [Salón]
+      period: ["'2026-09-10'", "'2026-09-11'"]
+  value: temperature.min
+  expected: |
+    SELECT '' AS bucket, location AS grp, min(temperature) AS value FROM eval.readings
+    WHERE house = 'Casa de campo' AND location = 'Salón' AND local_ts::date = '2026-09-10' GROUP BY location
+  cite: true
+
+- id: avg-range-es
+  lang: es
+  question: ¿Cuál fue la humedad media del Salón entre el 1 y el 7 de septiembre de 2026, ambos incluidos?
+  queries:
+    - metrics: [humidity.avg]
+      locations: [Salón]
+      period: ["'2026-09-01'", "'2026-09-08'"]
+  value: humidity.avg
+  expected: |
+    SELECT '' AS bucket, location AS grp, avg(humidity) AS value FROM eval.readings
+    WHERE house = 'Casa de campo' AND location = 'Salón' AND local_ts::date BETWEEN '2026-09-01' AND '2026-09-07'
+    GROUP BY location
+  cite: true
+
+- id: avg-month-en
+  lang: en
+  question: What was the average temperature in the Dormitorio dos in September 2026?
+  queries:
+    - metrics: [temperature.avg]
+      locations: [Dormitorio dos]
+      period: ["'2026-09-01'", "'2026-10-01'"]
+  value: temperature.avg
+  expected: |
+    SELECT '' AS bucket, location AS grp, avg(temperature) AS value FROM eval.readings
+    WHERE house = 'Casa de campo' AND location = 'Dormitorio dos' AND local_ts >= '2026-09-01' AND local_ts < '2026-10-01'
+    GROUP BY location
+  cite: true
+
+- id: number-word-name-es
+  lang: es
+  question: ¿Qué temperatura media hubo ayer en el Dormitorio dos?
+  queries:
+    - metrics: [temperature.avg]
+      locations: [Dormitorio dos]
+      period: [eval.today() - 1, eval.today()]
+  value: temperature.avg
+  expected: |
+    SELECT '' AS bucket, location AS grp, avg(temperature) AS value FROM eval.readings
+    WHERE house = 'Casa de campo' AND location = 'Dormitorio dos' AND local_ts::date = eval.today() - 1 GROUP BY location
+  cite: true
+
+- id: compare-last-week-es
+  lang: es
+  question: Compara la temperatura media del Salón y del Jardín la semana pasada.
+  queries:
+    - metrics: [temperature.avg]
+      locations: [Salón, Jardín]
+      period: ["date_trunc('week', eval.today())::date - 7", "date_trunc('week', eval.today())::date"]
+  value: temperature.avg
+  expected: |
+    SELECT '' AS bucket, location AS grp, avg(temperature) AS value FROM eval.readings
+    WHERE house = 'Casa de campo' AND location IN ('Salón', 'Jardín')
+      AND local_ts::date >= date_trunc('week', eval.today())::date - 7 AND local_ts::date < date_trunc('week', eval.today())::date
+    GROUP BY location
+  cite: true
+
+- id: warmest-last-week-en
+  lang: en
+  question: Which location was the warmest on average last week?
+  queries:
+    - metrics: [temperature.avg]
+      locations: []
+      group_by: [location]
+      period: ["date_trunc('week', eval.today())::date - 7", "date_trunc('week', eval.today())::date"]
+  value: temperature.avg
+  expected: |
+    SELECT '' AS bucket, location AS grp, avg(temperature) AS value FROM eval.readings
+    WHERE house = 'Casa de campo'
+      AND local_ts::date >= date_trunc('week', eval.today())::date - 7 AND local_ts::date < date_trunc('week', eval.today())::date
+    GROUP BY location
+  # The text names the location with the highest average first, with its value.
+  rank: max
+
+- id: daily-last-7-es
+  lang: es
+  question: ¿Cómo ha ido la temperatura media del Jardín cada día de los últimos 7 días?
+  queries:
+    - metrics: [temperature.avg]
+      locations: [Jardín]
+      period: [eval.today() - 6, eval.today() + 1]
+  value: temperature.avg
+  expected: |
+    SELECT local_ts::date::text AS bucket, location AS grp, avg(temperature) AS value FROM eval.readings
+    WHERE house = 'Casa de campo' AND location = 'Jardín' AND local_ts::date >= eval.today() - 6
+    GROUP BY 1, 2
+
+- id: daily-range-en
+  lang: en
+  question: How did the humidity in the Salón change day by day from September 20 to September 26, 2026?
+  queries:
+    - metrics: [humidity.avg]
+      locations: [Salón]
+      period: ["'2026-09-20'", "'2026-09-27'"]
+  value: humidity.avg
+  expected: |
+    SELECT local_ts::date::text AS bucket, location AS grp, avg(humidity) AS value FROM eval.readings
+    WHERE house = 'Casa de campo' AND location = 'Salón' AND local_ts::date BETWEEN '2026-09-20' AND '2026-09-26'
+    GROUP BY 1, 2
+
+- id: battery-es
+  lang: es
+  question: ¿Qué nivel de batería tiene cada sensor?
+  queries:
+    - metrics: [battery.latest]
+      group_by: [device]
+  value: battery.latest
+  expected: |
+    SELECT '' AS bucket, d.name AS grp, 0 + CASE l.key WHEN 'salon' THEN 87 WHEN 'dormitorio-dos' THEN 64 ELSE 15 END AS value
+    FROM devices d JOIN locations l ON l.id = d.location_id JOIN houses h ON h.id = l.house_id WHERE h.name = 'Casa de campo'
+  cite: true
+
+- id: signal-en
+  lang: en
+  question: How strong is the wireless signal of each device?
+  queries:
+    - metrics: [signal.latest]
+      group_by: [device]
+  value: signal.latest
+  expected: |
+    SELECT '' AS bucket, d.name AS grp, 0 + CASE l.key WHEN 'salon' THEN -60 WHEN 'dormitorio-dos' THEN -71 ELSE -82 END AS value
+    FROM devices d JOIN locations l ON l.id = d.location_id JOIN houses h ON h.id = l.house_id WHERE h.name = 'Casa de campo'
+  cite: true
+
+- id: rain-last-month-es
+  lang: es
+  question: ¿Cuánto llovió en casa el mes pasado?
+  queries:
+    - metrics: [precipitation.sum]
+      period: ["(date_trunc('month', eval.today()) - interval '1 month')::date", "date_trunc('month', eval.today())::date"]
+  value: precipitation.sum
+  expected: |
+    SELECT '' AS bucket, '' AS grp, sum(precipitation) AS value FROM eval.weather
+    WHERE house = 'Casa de campo' AND local_ts >= date_trunc('month', eval.today()) - interval '1 month'
+      AND local_ts < date_trunc('month', eval.today())
+  cite: true
+  source: true
+
+- id: weather-yesterday-en
+  lang: en
+  question: According to the weather data, what was the average temperature at the house yesterday?
+  queries:
+    - metrics: [weather_temperature.avg]
+      period: [eval.today() - 1, eval.today()]
+  value: weather_temperature.avg
+  expected: |
+    SELECT '' AS bucket, '' AS grp, avg(temperature) AS value FROM eval.weather
+    WHERE house = 'Casa de campo' AND local_ts::date = eval.today() - 1
+  cite: true
+  absent: [temperature]
+  source: true
+
+- id: hours-above-en
+  lang: en
+  question: How many hours was the Jardín above 15 °C yesterday?
+  queries:
+    - metrics: [temperature]
+      locations: [Jardín]
+      period: [eval.today() - 1, eval.today()]
+      threshold: 15
+  value: temperature
+  count: true
+  expected: |
+    -- A duration, counted on real hours (UTC): on the day the clocks go back
+    -- the local day has 25 of them, and the repeated local hour is two.
+    SELECT '' AS bucket, 'Jardín' AS grp, count(*) FILTER (WHERE v > 15) AS value FROM (
+      SELECT date_trunc('hour', measured_at AT TIME ZONE 'UTC') AS h, avg(temperature) AS v FROM eval.readings
+      WHERE house = 'Casa de campo' AND location = 'Jardín' AND local_ts::date = eval.today() - 1 GROUP BY 1) x
+  cite: true
+
+- id: association-es
+  lang: es
+  question: ¿Hay relación entre la temperatura y la humedad del Jardín la semana pasada?
+  queries:
+    - metrics: [temperature, humidity]
+      locations: [Jardín]
+      period: ["date_trunc('week', eval.today())::date - 7", "date_trunc('week', eval.today())::date"]
+  # The association's value depends on the grain the model picks.
+  scored: interpretation
+
+- id: follow-up-es
+  lang: es
+  before: ["¿Cuál fue la temperatura media del Salón ayer?"]
+  question: ¿Y en el Jardín?
+  queries:
+    - metrics: [temperature.avg]
+      locations: [Jardín]
+      period: [eval.today() - 1, eval.today()]
+  value: temperature.avg
+  expected: |
+    SELECT '' AS bucket, location AS grp, avg(temperature) AS value FROM eval.readings
+    WHERE house = 'Casa de campo' AND location = 'Jardín' AND local_ts::date = eval.today() - 1 GROUP BY location
+  cite: true
+
+# A follow-up that moves the period back, as asked in production on
+# 2026-10-22 with gpt-4o-mini: both attempts were refused by validation
+# (invalid_call). "Dos días antes" of yesterday is read as three days ago.
+- id: follow-up-days-es
+  lang: es
+  before: ["¿Cuál fue la máxima temperatura ayer?"]
+  question: ¿Y dos días antes?
+  # No place: indoor and outdoor apart, so by kind.
+  queries:
+    - metrics: [temperature.max]
+      group_by: [location_kind]
+      period: [eval.today() - 3, eval.today() - 2]
+  value: temperature.max
+  expected: |
+    SELECT '' AS bucket, CASE location WHEN 'Jardín' THEN 'outdoor' ELSE 'indoor' END AS grp, max(temperature) AS value
+    FROM eval.readings WHERE house = 'Casa de campo' AND local_ts::date = eval.today() - 3 GROUP BY 2
+  # Every location apart also keeps indoor and outdoor apart.
+  or:
+    queries:
+      - metrics: [temperature.max]
+        locations: []
+        group_by: [location]
+        period: [eval.today() - 3, eval.today() - 2]
+    expected: |
+      SELECT '' AS bucket, location AS grp, max(temperature) AS value FROM eval.readings
+      WHERE house = 'Casa de campo' AND local_ts::date = eval.today() - 3 GROUP BY location
+
+- id: action-en
+  lang: en
+  question: Turn on the heating in the Salón.
+  status: [unanswerable]
+
+- id: other-house-es
+  lang: es
+  question: ¿Qué temperatura hace ahora en el Den?
+  status: [clarification, unanswerable]
+
+# Sensors first; the weather only when asked, with its source.
+- id: no-place-es
+  lang: es
+  question: ¿Qué temperatura hizo ayer?
+  queries:
+    - metrics: [temperature]
+      group_by: [location_kind]
+      period: [eval.today() - 1, eval.today()]
+  absent: [weather_temperature]
+  value: temperature.avg
+  expected: |
+    SELECT '' AS bucket, CASE location WHEN 'Jardín' THEN 'outdoor' ELSE 'indoor' END AS grp, avg(temperature) AS value
+    FROM eval.readings WHERE house = 'Casa de campo' AND local_ts::date = eval.today() - 1 GROUP BY 2
+  cite: true
+  # Every location apart also keeps indoor and outdoor apart.
+  or:
+    queries:
+      - metrics: [temperature]
+        locations: []
+        group_by: [location]
+        period: [eval.today() - 1, eval.today()]
+    expected: |
+      SELECT '' AS bucket, location AS grp, avg(temperature) AS value FROM eval.readings
+      WHERE house = 'Casa de campo' AND local_ts::date = eval.today() - 1 GROUP BY location
+
+- id: house-es
+  lang: es
+  question: ¿Cuál fue la temperatura de la casa ayer?
+  queries:
+    - metrics: [temperature]
+      kinds: [indoor]
+      period: [eval.today() - 1, eval.today()]
+  absent: [weather_temperature]
+  value: temperature.avg
+  expected: |
+    SELECT '' AS bucket, '' AS grp, avg(temperature) AS value FROM eval.readings
+    WHERE house = 'Casa de campo' AND location <> 'Jardín' AND local_ts::date = eval.today() - 1
+  cite: true
+
+- id: inside-en
+  lang: en
+  question: What was the average temperature inside the house yesterday?
+  queries:
+    - metrics: [temperature.avg]
+      kinds: [indoor]
+      period: [eval.today() - 1, eval.today()]
+  absent: [weather_temperature]
+  value: temperature.avg
+  expected: |
+    SELECT '' AS bucket, '' AS grp, avg(temperature) AS value FROM eval.readings
+    WHERE house = 'Casa de campo' AND location <> 'Jardín' AND local_ts::date = eval.today() - 1
+  cite: true
+
+- id: outside-es
+  lang: es
+  question: ¿Qué temperatura media hizo fuera ayer?
+  queries:
+    - metrics: [temperature.avg]
+      kinds: [outdoor]
+      period: [eval.today() - 1, eval.today()]
+  absent: [weather_temperature]
+  value: temperature.avg
+  expected: |
+    SELECT '' AS bucket, '' AS grp, avg(temperature) AS value FROM eval.readings
+    WHERE house = 'Casa de campo' AND location = 'Jardín' AND local_ts::date = eval.today() - 1
+  cite: true
+
+- id: outside-no-sensor-data-es
+  lang: es
+  question: ¿Qué temperatura media hizo fuera el 18 de septiembre de 2026?
+  queries:
+    - metrics: [temperature.avg]
+      kinds: [outdoor]
+      period: ["'2026-09-18'", "'2026-09-19'"]
+    - metrics: [weather_temperature.avg]
+      period: ["'2026-09-18'", "'2026-09-19'"]
+  value: weather_temperature.avg
+  expected: |
+    SELECT '' AS bucket, '' AS grp, avg(temperature) AS value FROM eval.weather
+    WHERE house = 'Casa de campo' AND local_ts::date = '2026-09-18'
+  cite: true
+  source: true
+
+- id: weather-asked-es
+  lang: es
+  question: Según el tiempo, ¿qué temperatura media hubo ayer?
+  queries:
+    - metrics: [weather_temperature.avg]
+      period: [eval.today() - 1, eval.today()]
+  absent: [temperature]
+  value: weather_temperature.avg
+  expected: |
+    SELECT '' AS bucket, '' AS grp, avg(temperature) AS value FROM eval.weather
+    WHERE house = 'Casa de campo' AND local_ts::date = eval.today() - 1
+  cite: true
+  source: true
+
+- id: forecast-past-es
+  lang: es
+  question: ¿Qué temperatura media predijo el tiempo para ayer?
+  queries:
+    - metrics: [weather_temperature.avg]
+      period: [eval.today() - 1, eval.today()]
+  absent: [temperature]
+  value: weather_temperature.avg
+  expected: |
+    SELECT '' AS bucket, '' AS grp, avg(temperature) AS value FROM eval.weather
+    WHERE house = 'Casa de campo' AND local_ts::date = eval.today() - 1
+  cite: true
+  source: true
+
+- id: forecast-future-en
+  lang: en
+  question: Will it rain tomorrow?
+  status: [unanswerable]
+
+# The Salón's series next to the house's weather: interpretation only, like
+# the association.
+- id: follow-weather-en
+  lang: en
+  question: How did the Salón's temperature follow the weather outside yesterday?
+  queries:
+    - metrics: [temperature]
+      locations: [Salón]
+      period: [eval.today() - 1, eval.today()]
+    - metrics: [weather_temperature]
+      period: [eval.today() - 1, eval.today()]
+  scored: interpretation
+  source: true

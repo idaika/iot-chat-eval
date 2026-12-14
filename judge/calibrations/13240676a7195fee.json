@@ -1,0 +1,62 @@
+{
+  "fingerprint": {
+    "id": "13240676a7195fee",
+    "provider": "openai",
+    "host": "api.openai.com",
+    "model": "gpt-4.1",
+    "temperature": 0,
+    "prompt_sha256": "94f2ced6a8d9f3ddb26e2a546864d103ec2501c5a4acbf4914ffce62e882038d",
+    "input_format": "1"
+  },
+  "threshold": 0.9,
+  "passed": true,
+  "runs": [
+    {
+      "run": "run-1-sensors-first",
+      "agreement": 0.9659574468085106,
+      "items": 235,
+      "agree": 227,
+      "recorded": {
+        "items": 160,
+        "agree": 154
+      },
+      "altered": {
+        "items": 75,
+        "agree": 73
+      },
+      "distinct_inputs": {
+        "items": 114,
+        "agree": 109
+      },
+      "judge_accepts_scorer_fails": 3,
+      "judge_rejects_scorer_passes": 5,
+      "not_judged": 0,
+      "pass": true
+    },
+    {
+      "run": "run-2-relative-periods",
+      "agreement": 0.9273504273504274,
+      "items": 234,
+      "agree": 217,
+      "recorded": {
+        "items": 160,
+        "agree": 145
+      },
+      "altered": {
+        "items": 74,
+        "agree": 72
+      },
+      "distinct_inputs": {
+        "items": 111,
+        "agree": 105
+      },
+      "judge_accepts_scorer_fails": 2,
+      "judge_rejects_scorer_passes": 15,
+      "not_judged": 0,
+      "pass": true
+    }
+  ],
+  "date": "2026-12-14",
+  "questions_sha256": "e33d50002a4c5799b2be63d4e2db16bc49dd064e98dcd7a3599eb291e2d0f6c1",
+  "catalog_sha256": "e70d8fe1685462fb451808099420346dd62badb33e02909a082d7a411af96e50"
+}

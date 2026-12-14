@@ -1,0 +1,9 @@
+{
+  "name": "run-2-relative-periods",
+  "label": "Relative periods first; today and the current year in the prompt",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "clock": "2026-10-26T15:30:00Z",
+  "provider_requests": 402,
+  "request_findings": 0
+}

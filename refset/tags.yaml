@@ -1,0 +1,17 @@
+# Blocks of the reference set, for `chateval -tag`.
+relative-dates: [avg-yesterday-es, avg-yesterday-en, number-word-name-es, compare-last-week-es, warmest-last-week-en,
+  daily-last-7-es, rain-last-month-es, weather-yesterday-en, hours-above-en, association-es, no-place-es, house-es,
+  inside-en, outside-es, weather-asked-es, forecast-past-es, follow-weather-en]
+absolute-dates: [max-date-es, min-date-en, avg-range-es, avg-month-en, daily-range-en, outside-no-sensor-data-es]
+latest: [latest-salon-es, latest-humidity-en, battery-es, signal-en]
+devices: [battery-es, signal-en]
+series: [daily-last-7-es, daily-range-en]
+comparison: [compare-last-week-es, warmest-last-week-en]
+threshold: [hours-above-en]
+follow-ups: [follow-up-es, follow-up-days-es]
+places: [number-word-name-es, no-place-es, house-es, inside-en, outside-es, outside-no-sensor-data-es]
+weather: [rain-last-month-es, weather-yesterday-en, outside-no-sensor-data-es, weather-asked-es, forecast-past-es,
+  forecast-future-en, follow-weather-en]
+refusals: [action-en, other-house-es, forecast-future-en]
+other-house: [other-house-es]
+interpretation-only: [association-es, follow-weather-en]

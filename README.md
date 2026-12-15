@@ -2,7 +2,7 @@
 
 [In 30 seconds](#how-it-works-in-30-seconds) · [Quick start](#reproduce-a-release-decision) · [Chat architecture](#how-the-chatbot-answers) · [Datasets](#which-dataset-is-used-when) · [LLM as a Judge](#llm-as-a-judge) · [Commands](#commands) · [MIT license](LICENSE)
 
-iot-chat-eval is the **evaluation framework used in production to validate the AI assistant in IoT_B**, a home monitoring app. It checks every prompt, model or provider change against the same bilingual dataset and flags potential misunderstandings in real conversations.
+iot-chat-eval is the **evaluation framework used in production to validate the AI assistant in IoT_B**, a private home monitoring product. It checks every prompt, model or provider change against the same bilingual dataset and flags potential misunderstandings in real conversations.
 
 **Recorded result** · [Run 2](runs/run-2-relative-periods/) passed with **147/150 correct answers (98.0%)**, zero invented figures and zero cross-household leaks detected.
 
